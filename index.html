@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Triarch Front V.1.39</title>
+<title>Triarch Front V.1.40</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><meta name="theme-color" content="#070d15">
 <style>:root{--bg:#070b10;--ac:#43c6ff;--ac2:#ffb347;--tx:#e8f0f8;--mut:#8ea4ba;--bd:rgba(120,190,255,.22);--ok:#5ee08a;--bad:#ff6b6b;--warn:#ffcf4d;--epic:#c58bff;--gold:#ffd76a;
 --gl:linear-gradient(180deg,rgba(28,42,60,.74),rgba(9,15,23,.78))}
@@ -372,6 +372,8 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 .cr-r{margin:7px 0}.cr-r b{display:block;font-size:19px;font-weight:700;color:#f2f7fb;letter-spacing:.6px}.cr-r small{display:block;font-size:11.5px;color:#8da3b8;letter-spacing:.5px;margin-bottom:1px}
 .cr-end{margin-top:46px;padding-bottom:26px}.cr-line{width:70px;height:2px;margin:0 auto 18px;background:linear-gradient(90deg,transparent,#ffb347,transparent)}.cr-end p{font-size:16px;line-height:1.7;color:#d9e6f2;margin:0}.cr-end p b{display:block;font-size:22px;letter-spacing:1px;color:#ffd58a;text-shadow:0 0 16px rgba(255,170,50,.35)}.cr-end small{display:block;margin-top:16px;color:#6f879c;letter-spacing:2px}
 @media (prefers-reduced-motion:reduce){.cr-roll.go{animation:none;transform:translateY(0)}.cr-wrap{overflow:auto}}
+
+.toast .ti.pic{width:52px;height:52px;padding:0;overflow:hidden}.toast .ti.pic img{width:100%;height:100%;object-fit:cover;display:block}
 </style></head>
 <body><div id="intro"><video playsinline preload="none"></video><div class="iv-gate"><div class="iv-gl">TRIARCH FRONT</div><button class="iv-go" id="iv-go" disabled>MEMUAT…</button><div class="iv-gs">dengan suara</div></div><button class="iv-skip" id="iv-skip">LEWATI ›</button></div>
 <canvas id="gl"></canvas><canvas id="ov"></canvas>
@@ -400,7 +402,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 </div>
 <div id="tip" class="glass hidden"></div>
 <div id="screens"></div><div id="veil"></div>
-<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.39 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
+<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.40 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -6269,7 +6271,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 'use strict';
 let ME = 0; // indeks tim milik pemain di perangkat ini (multiplayer: 0 = tuan rumah, 1 = tamu)
 // ===== TRIARCH FRONT - konfigurasi & data =====
-const VERSION = 'V.1.39';
+const VERSION = 'V.1.40';
 const TITLE = 'TRIARCH FRONT';
 const TILE = 2, MAPN = 192, WORLD = TILE * MAPN, MAPK = MAPN / 96;
 const SIM_DT = 1 / 30;
@@ -9492,7 +9494,7 @@ function thumbURL(k, type, team) {
       const o = makeObj(k, type, team || 0); const root = o.root; root.rotation.y = k === 'u' ? -0.55 : 0.5;
       THUMB.scene.add(root); root.updateMatrixWorld(true);
       const box = new THREE.Box3().setFromObject(root), ctr = box.getCenter(new THREE.Vector3()), sz = box.getSize(new THREE.Vector3());
-      const rad = Math.max(Math.hypot(sz.x, sz.z) * 0.4 + sz.y * 0.12, sz.y * 0.62) + 0.1, dist = rad / Math.tan(THUMB.cam.fov * Math.PI / 360) * 0.88;
+      const rad = Math.max(Math.hypot(sz.x, sz.z) * 0.36 + sz.y * 0.1, sz.y * 0.64) + 0.08, dist = rad / Math.tan(THUMB.cam.fov * Math.PI / 360) * 0.88;
       THUMB.cam.position.set(ctr.x + dist * 0.62, ctr.y + dist * 0.55, ctr.z + dist * 0.78); THUMB.cam.lookAt(ctr.x, ctr.y - sz.y * 0.05, ctr.z);
       THUMB.ground.position.set(ctr.x, box.min.y + 0.03, ctr.z); THUMB.ground.scale.setScalar(Math.max(sz.x, sz.z) * 1.1); { const e = Math.max(sz.x, sz.z, sz.y) * 1.2; THUMB.dl.position.set(ctr.x - e * 0.5, ctr.y + e, ctr.z + e * 0.7); THUMB.dl.target.position.copy(ctr); const sc = THUMB.dl.shadow.camera; sc.left = sc.bottom = -e; sc.right = sc.top = e; sc.near = 0.1; sc.far = e * 4; sc.updateProjectionMatrix(); } THUMB.scene.add(THUMB.ground);
       THUMB.r.render(THUMB.scene, THUMB.cam); THUMB.scene.remove(THUMB.ground); { const x = THUMB.out.getContext('2d'); x.clearRect(0, 0, 360, 360); x.imageSmoothingQuality = 'high'; x.drawImage(THUMB.r.domElement, 0, 0, 360, 360); url = THUMB.out.toDataURL('image/png'); } THUMB.scene.remove(root);
@@ -10441,45 +10443,255 @@ BLDS.barak.w = 4;
   for (const f of ['k', 'd']) if (BMODEL_F[f] && BMODEL_F[f].barak) { const o = BMODEL_F[f].barak; BMODEL_F[f].barak = function (dd) { return _barakExtra(o(dd), dd); }; }
 }
 
-// ---------- detail kendaraan (dipasang otomatis) ----------
-function _vehDetail(r) {
-  try {
-    const b = r.b; if (!b || !b.n.length) return r;
-    const bb = new THREE.Box3(); for (const it of b.n) { it.g.computeBoundingBox(); bb.union(it.g.boundingBox); }
-    const L = bb.max.x - bb.min.x, hz = (bb.max.z - bb.min.z) / 2, top = bb.max.y, lo = bb.min.y;
-    if (L < 1.2 || !isFinite(L)) return r;
-    for (const s of [-1, 1]) {
-      b.box(0.08, 0.17, 0.3, bb.max.x + 0.02, lo + (top - lo) * 0.42, s * hz * 0.5, 0xfff2b0).box(0.08, 0.15, 0.26, bb.min.x - 0.02, lo + (top - lo) * 0.42, s * hz * 0.5, 0xd02a2a);
-      b.box(0.5, 0.34, 0.2, bb.min.x + L * 0.28, lo + (top - lo) * 0.38, s * (hz + 0.1), s > 0 ? PAL.olive : PAL.tan);
-    }
-    b.box(0.18, 0.14, 0.3, bb.max.x + 0.06, lo + 0.3, 0, PAL.dark).box(0.18, 0.14, 0.3, bb.min.x - 0.06, lo + 0.3, 0, PAL.dark);
-    b.px(0.55, 0.06, bb.min.x + 0.12, lo + (top - lo) * 0.55, -hz * 0.8, PAL.black, 6);
-    if (!r.t) b.py(1.5, 0.022, bb.min.x + L * 0.14, top + 0.7, hz * 0.7, PAL.black, 4).box(0.3, 0.14, 0.02, bb.min.x + L * 0.14 - 0.15, top + 1.35, hz * 0.7, 'T');
-    if (r.t) {
-      const t = r.t, tb = new THREE.Box3(); for (const it of t.n) { it.g.computeBoundingBox(); tb.union(it.g.boundingBox); }
-      const tt = tb.max.y, cx = tb.min.x + (tb.max.x - tb.min.x) * 0.28, tz = (tb.max.z - tb.min.z) / 2;
-      if (isFinite(tt) && tz > 0.3) {
-        t.cyl(0.26, 0.29, 0.16, cx, tt + 0.08, tz * 0.4, PAL.dark, 10).cyl(0.2, 0.2, 0.05, cx, tt + 0.18, tz * 0.4, PAL.black, 10).px(0.6, 0.035, cx + 0.3, tt + 0.28, tz * 0.4, PAL.black, 5);
-        for (const s of [-1, 1]) for (let i = 0; i < 3; i++) t.cyl(0.05, 0.05, 0.22, tb.min.x + 0.35, tt - 0.25, s * (tz + 0.04) + 0 + (i - 1) * 0.0, PAL.dark, 5, 0, 0.0).px(0.12, 0.05, tb.min.x + 0.45 + i * 0.0, tt - 0.22 + i * 0.1 - 0.1, s * (tz + 0.04), PAL.black, 5);
-        t.py(1.2, 0.02, tb.min.x + 0.3, tt + 0.55, -tz * 0.55, PAL.black, 4);
-      }
-    }
-  } catch (e) { }
-  return r;
-}
-for (const k of Object.keys(UMODEL)) {
-  const u = UNITS[k]; if (!u || u.air || u.armor === 'inf' || k === 'jet' || k === 'heli') continue;
-  const f = UMODEL[k]; UMODEL[k] = function () { return _vehDetail(f()); };
-}
-// prajurit: bahu & leher bulat supaya tidak kotak
-{
-  const _s2 = soldier2;
-  soldier2 = function (o) {
-    const r = _s2(o), b = r.b, v = (o && o.vest) || PAL.olive;
-    for (const s of [-1, 1]) { b.sph(0.14, 0, 1.6, s * 0.3, v, 8).sph(0.07, 0.34, 1.2, s * 0.36 * 0.9, PAL.skin, 6); }
-    b.cyl(0.14, 0.17, 0.12, 0, 1.7, 0, PAL.skin, 8).cyl(0.2, 0.2, 0.05, 0, 1.01, 0, 0x2a2e24, 10);
-    return r;
+
+// ---- 69_models2.js ----
+'use strict';
+// ===== V.1.40: prajurit & kendaraan dibuat ulang — bentuk halus (profil ekstrusi, elipsoid, anggota badan) =====
+Object.assign(PB.prototype, {
+  ell(rx, ry, rz, x, y, z, c, seg) { const g = new THREE.SphereGeometry(1, seg || 14, Math.max(6, (seg || 14) >> 1)); g.scale(rx, ry, rz); return this.add(g, x, y, z, c, 0, 0, 0); },
+  // batang bulat dari titik a ke titik c, jari-jari r0 -> r1
+  limb(a, c2, r0, r1, col, seg) {
+    const dx = c2[0] - a[0], dy = c2[1] - a[1], dz = c2[2] - a[2], L = Math.hypot(dx, dy, dz) || 0.001;
+    const g = new THREE.CylinderGeometry(r1, r0, L, seg || 9); const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(dx / L, dy / L, dz / L));
+    g.applyMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(q)); g.translate((a[0] + c2[0]) / 2, (a[1] + c2[1]) / 2, (a[2] + c2[2]) / 2); return this.add(g, 0, 0, 0, col, 0, 0, 0);
+  },
+  // profil samping (x,y) diekstrusi selebar w pada sumbu z, dengan tepi membulat
+  prof(pts, w, x, y, z, c, bev, ry) {
+    const sh = new THREE.Shape(); sh.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) sh.lineTo(pts[i][0], pts[i][1]);
+    bev = bev === undefined ? 0.07 : bev; const dp = Math.max(0.02, w - 2 * bev);
+    const g = new THREE.ExtrudeGeometry(sh, { depth: dp, bevelEnabled: bev > 0, bevelSize: bev, bevelThickness: bev, bevelSegments: 2, curveSegments: 6 });
+    g.translate(0, 0, -dp / 2); return this.add(g, x, y, z, c, 0, ry || 0, 0);
+  },
+  // lintasan rantai berujung bulat
+  track(len, h, w, x, y, z, c) {
+    const r = h / 2, pts = [], n = 7; for (let i = 0; i <= n; i++) { const a = -Math.PI / 2 + Math.PI * i / n; pts.push([len / 2 - r + Math.cos(a) * r, r + Math.sin(a) * r]); }
+    for (let i = 0; i <= n; i++) { const a = Math.PI / 2 + Math.PI * i / n; pts.push([-len / 2 + r + Math.cos(a) * r, r + Math.sin(a) * r]); }
+    return this.prof(pts, w, x, y, z, c, 0.05);
+  },
+  tire(r, w, x, y, z) { return this.cyl(r, r, w, x, y, z, PAL.black, 16, Math.PI / 2, 0).cyl(r * 0.62, r * 0.62, w + 0.04, x, y, z, 0x7b838c, 12, Math.PI / 2, 0).cyl(r * 0.22, r * 0.22, w + 0.1, x, y, z, 0x2c3036, 8, Math.PI / 2, 0); },
+  fender(r, w, x, y, z, c) {   // lengkung penutup roda (tipis)
+    const pts = [], n = 8, ro = r + 0.1, ri = r + 0.02;
+    for (let i = 0; i <= n; i++) { const a = Math.PI * 0.95 * i / n + 0.03; pts.push([Math.cos(a) * ro, Math.sin(a) * ro]); }
+    for (let i = n; i >= 0; i--) { const a = Math.PI * 0.95 * i / n + 0.03; pts.push([Math.cos(a) * ri, Math.sin(a) * ri]); }
+    return this.prof(pts, w, x, y, z, c, 0.025);
+  },
+  lamp(x, y, z, r, c) { return this.cyl(r, r, 0.07, x, y, z, c || 0xfff2b0, 10, 0, Math.PI / 2); }
+});
+
+// ---------- PRAJURIT ----------
+function soldier2(o) {
+  const b = new PB(); b.s = 0.9; const pants = o.pants || 0x4b5338, vest = o.vest || PAL.olive, helm = o.helm || 0x3b4a2e, kind = o.weapon, DK = 0x2b3023, GL = 0x1d1f22;
+  // badan
+  b.ell(0.21, 0.15, 0.27, 0, 0.99, 0, pants).ell(0.23, 0.045, 0.29, 0, 1.07, 0, 0x16191c).box(0.1, 0.1, 0.1, 0.23, 1.06, 0, 0xb09a54)
+    .ell(0.25, 0.3, 0.3, 0, 1.32, 0, vest).ell(0.27, 0.27, 0.34, 0.01, 1.56, 0, vest)
+    .box(0.1, 0.44, 0.42, 0.22, 1.46, 0, DK).box(0.12, 0.16, 0.12, 0.29, 1.2, -0.14, 0x383e2b).box(0.12, 0.16, 0.12, 0.29, 1.2, 0.0, 0x383e2b).box(0.12, 0.16, 0.12, 0.29, 1.2, 0.14, 0x383e2b)
+    .box(0.14, 0.2, 0.1, 0.0, 1.0, 0.3, 0x383e2b).cyl(0.045, 0.045, 0.2, 0.0, 1.0, -0.31, 0x4a5d6a, 8)
+    .box(0.26, 0.5, 0.46, -0.3, 1.45, 0, o.pack || 'T').cyl(0.1, 0.1, 0.48, -0.32, 1.76, 0, 0x2f3524, 10, Math.PI / 2, 0)
+    .cyl(0.075, 0.1, 0.14, 0.0, 1.76, 0, PAL.skin, 8);
+  // kepala + helm
+  b.ell(0.155, 0.19, 0.145, 0.01, 1.9, 0, PAL.skin, 12).ell(0.03, 0.03, 0.03, 0.17, 1.86, 0, 0xc29672, 6);
+  if (o.hat === 'boonie') b.cyl(0.36, 0.36, 0.03, 0, 1.99, 0, helm, 16).cyl(0.2, 0.23, 0.15, 0, 2.06, 0, helm, 12).cyl(0.205, 0.205, 0.03, 0, 2.0, 0, 0x2f3b2a, 12).box(0.06, 0.2, 0.06, 0.2, 1.95, 0.14, 0x3f4f2c);
+  else b.ell(0.235, 0.2, 0.225, 0, 1.98, 0, helm, 14).cyl(0.255, 0.265, 0.045, 0, 1.91, 0, helm, 16).cyl(0.238, 0.238, 0.05, 0, 1.99, 0, o.band || 'T', 14).box(0.1, 0.07, 0.07, 0.22, 2.04, 0, 0x18181a).ell(0.06, 0.05, 0.17, 0.16, 1.9, 0, GL, 8);
+  // lengan (dari bahu -> siku -> tangan)
+  const hands = kind === 'rocket' ? { L: [0.5, 1.6, -0.3], R: [-0.08, 1.52, -0.24] } : kind === 'tool' ? { L: [0.42, 1.28, -0.3], R: [0.5, 1.3, 0.3] } : (kind === 'medic' || kind === 'none') ? { L: [0.1, 1.08, -0.4], R: [0.1, 1.08, 0.4] } : { L: [0.58, 1.3, 0.14], R: [0.12, 1.2, 0.21] };
+  for (const [sd, hd] of [[-1, hands.L], [1, hands.R]]) {
+    const sh = [0, 1.62, sd * 0.35], el = [(sh[0] + hd[0]) / 2 - 0.06, Math.min(sh[1], hd[1]) - 0.1, sd * 0.42];
+    b.sph(0.1, sh[0], sh[1], sh[2], vest, 8).limb(sh, el, 0.085, 0.07, vest).limb(el, hd, 0.065, 0.052, vest).sph(0.062, hd[0], hd[1], hd[2], 0x2a2a2a, 7);
+  }
+  if (kind === 'rifle' || kind === 'sniper') {
+    const L = kind === 'sniper' ? 1.5 : 1.0;
+    b.box(0.3, 0.14, 0.1, 0.1, 1.25, 0.2, 0x3d2f22).box(0.5, 0.11, 0.09, 0.4, 1.28, 0.2, PAL.black).px(0.2 + L * 0.5, 0.025, 0.7 + L * 0.2, 1.29, 0.2, PAL.black).box(0.35, 0.1, 0.1, 0.62, 1.26, 0.2, 0x2a2a2a).box(0.08, 0.2, 0.08, 0.44, 1.12, 0.2, PAL.black);
+    if (kind === 'sniper') b.px(0.4, 0.045, 0.4, 1.39, 0.2, PAL.dark).tilt(0.03, 0.3, 0.03, 0.95, 1.18, 0.28, PAL.black, 0.3).tilt(0.03, 0.3, 0.03, 0.95, 1.18, 0.12, PAL.black, -0.3).box(0.3, 0.3, 0.06, -0.1, 1.6, 0.42, 0x4b5a35).box(0.3, 0.3, 0.06, 0.05, 1.5, -0.4, 0x4b5a35);
+    else b.box(0.18, 0.07, 0.07, 0.4, 1.38, 0.2, PAL.dark);
+  }
+  if (kind === 'rocket') {
+    b.px(1.6, 0.12, 0.15, 1.7, -0.28, PAL.tan, 10).cyl(0.17, 0.12, 0.25, -0.7, 1.7, -0.28, PAL.dark, 10, 0, Math.PI / 2).add(new THREE.ConeGeometry(0.13, 0.4, 8), 1.1, 1.7, -0.28, PAL.orange, 0, 0, -Math.PI / 2)
+      .box(0.1, 0.18, 0.1, 0.4, 1.52, -0.28, PAL.black).box(0.14, 0.1, 0.1, 0.5, 1.84, -0.28, PAL.dark);
+  }
+  if (kind === 'tool') {
+    b.box(0.5, 0.28, 0.3, -0.42, 1.0, 0, 'T').px(0.8, 0.03, 0.55, 1.28, 0.3, PAL.light).box(0.14, 0.1, 0.2, 0.98, 1.28, 0.3, PAL.light).box(0.25, 0.2, 0.25, 0.5, 1.0, -0.36, PAL.orange).limb([0.3, 1.3, 0.3], [0.55, 1.15, 0.3], 0.025, 0.025, PAL.dark);
+  }
+  if (kind === 'medic') {
+    b.box(0.46, 0.44, 0.5, -0.45, 1.3, 0, PAL.white).box(0.04, 0.3, 0.1, -0.7, 1.32, 0, 0xd83a3a).box(0.04, 0.1, 0.3, -0.7, 1.32, 0, 0xd83a3a).box(0.04, 0.3, 0.1, 0.31, 1.52, 0, 0xd83a3a).box(0.04, 0.1, 0.3, 0.31, 1.52, 0, 0xd83a3a)
+      .box(0.3, 0.2, 0.2, 0.42, 1.0, -0.33, PAL.white).box(0.04, 0.12, 0.04, 0.53, 1.0, -0.33, 0xd83a3a).box(0.04, 0.04, 0.12, 0.53, 1.0, -0.33, 0xd83a3a);
+  }
+  const leg = () => {
+    const l = new PB(); l.s = 0.9;
+    l.limb([0, 0, 0], [0.04, -0.46, 0], 0.125, 0.095, pants).ell(0.115, 0.11, 0.115, 0.06, -0.47, 0, 0x3a4130, 8).limb([0.04, -0.46, 0], [0, -0.8, 0], 0.09, 0.07, pants).box(0.1, 0.12, 0.1, 0.12, -0.2, 0.0, 0x383e2b)
+      .ell(0.17, 0.085, 0.105, 0.07, -0.86, 0, 0x18181a, 8).box(0.34, 0.04, 0.2, 0.07, -0.93, 0, 0x0d0d0d).cyl(0.075, 0.08, 0.1, 0, -0.78, 0, 0x2e3322, 8);
+    return l;
   };
+  const hipY = 0.93 * 0.9, hz = 0.15 * 0.9;
+  return { b, parts: [{ b: leg(), pos: [0, hipY, hz], anim: 'legA' }, { b: leg(), pos: [0, hipY, -hz], anim: 'legB' }] };
+}
+
+// ---------- TANK ----------
+function tankModel(heavy) {
+  const b = new PB(), t = new PB(); const s = heavy ? 1.26 : 1; b.s = s; t.s = s;
+  const hull = heavy ? 0x4a525c : PAL.steel, arm = heavy ? 0x59626d : 0x6a7480, DK = 0x2a2d31, TR = 0x1b1d20;
+  // badan: profil sisi (glacis miring di depan, geladak mesin di belakang)
+  b.prof([[-2.0, 0.45], [-2.05, 0.95], [-1.7, 1.12], [0.9, 1.15], [1.55, 0.95], [2.05, 0.72], [2.08, 0.5], [1.7, 0.4]], 1.9, 0, 0, 0, hull, 0.09);
+  b.prof([[-1.95, 1.12], [-1.2, 1.3], [-0.2, 1.3], [0.2, 1.15]], 1.7, 0, 0, 0, arm, 0.06);         // dek di bawah turret
+  for (const sd of [-1, 1]) {
+    b.track(4.15, 0.85, 0.55, 0, 0.0, sd * 1.2, TR).prof([[-2.0, 0], [-2.0, 0.07], [1.5, 0.07], [2.1, -0.04], [2.1, -0.08], [1.5, 0]], 0.78, 0, 0.93, sd * 1.2, arm, 0.03);   // fender
+    for (let i = 0; i < 6; i++) b.cyl(0.26, 0.26, 0.14, -1.45 + i * 0.58, 0.42, sd * 1.5, 0x3a3f46, 14, Math.PI / 2, 0).cyl(0.11, 0.11, 0.17, -1.45 + i * 0.58, 0.42, sd * 1.5, 0x8a929c, 8, Math.PI / 2, 0);
+    b.cyl(0.34, 0.34, 0.15, -1.85, 0.48, sd * 1.5, 0x2f343a, 14, Math.PI / 2, 0).cyl(0.32, 0.32, 0.15, 1.85, 0.48, sd * 1.5, 0x2f343a, 14, Math.PI / 2, 0).cyl(0.14, 0.14, 0.18, 1.85, 0.48, sd * 1.5, 0x8a929c, 8, Math.PI / 2, 0);
+    for (let i = 0; i < 3; i++) b.cyl(0.07, 0.07, 0.12, -1.0 + i * 0.9, 0.82, sd * 1.5, 0x20242a, 8, Math.PI / 2, 0);
+    b.box(3.2, 0.34, 0.07, -0.1, 0.72, sd * 1.52, arm).box(3.2, 0.05, 0.075, -0.1, 0.78, sd * 1.52, 'T').lamp(2.07, 0.68, sd * 0.65, 0.1).box(0.4, 0.16, 0.3, -1.9, 0.78, sd * 0.7, 0x39414a);
+    b.px(2.4, 0.035, -0.1, 1.0, sd * 1.0, 0x2c3036, 6);                                                   // kabel derek
+  }
+  b.cyl(0.22, 0.22, 0.12, 1.0, 1.3, 0.5, hull, 12).box(0.1, 0.07, 0.26, 1.14, 1.37, 0.5, 0x0f1114).box(1.3, 0.07, 0.5, -1.3, 1.17, 0, 0x16191c).vent(-1.35, 1.2, 0.0, 1.1, 0.06, 0.9)
+    .cyl(0.12, 0.12, 0.7, -2.0, 0.95, 0.55, DK, 10).cyl(0.12, 0.12, 0.7, -2.0, 0.95, -0.55, DK, 10).px(0.5, 0.07, -2.2, 1.05, 0.55, 0x1a1a1a, 8).px(0.5, 0.07, -2.2, 1.05, -0.55, 0x1a1a1a, 8)
+    .py(2.3, 0.014, -1.75, 2.45, 0.8, PAL.black, 5).box(0.5, 0.22, 0.25, 1.0, 0.8, 0.0, PAL.dark).crate(-0.9, 1.13, -0.65, 0.35, 0x4a5230);
+  // turret
+  t.prof([[-1.0, 0.0], [-1.08, 0.42], [-0.5, 0.64], [0.55, 0.6], [1.05, 0.36], [1.08, 0.0]], 1.55, 0, 0, 0, hull, 0.09);
+  t.prof([[-1.35, 0.05], [-1.35, 0.5], [-0.95, 0.52], [-0.9, 0.05]], 1.35, 0, 0, 0, 0x3f4750, 0.07);     // bagian belakang turret
+  t.cyl(0.97, 1.0, 0.13, 0, 0.06, 0, DK, 20).cyl(0.34, 0.34, 0.5, 1.12, 0.3, 0, 0x39414a, 14, Math.PI / 2, 0).box(0.7, 0.04, 0.7, -0.15, 0.68, 0, 'T').box(1.0, 0.06, 0.18, -0.1, 0.62, 0.78, arm).box(1.0, 0.06, 0.18, -0.1, 0.62, -0.78, arm)
+    .cyl(0.28, 0.3, 0.14, -0.45, 0.68, -0.4, PAL.steel, 12).dome(0.26, -0.45, 0.74, -0.4, PAL.steel).px(0.5, 0.025, -0.2, 0.95, -0.4, PAL.black).cyl(0.24, 0.24, 0.07, -0.35, 0.65, 0.4, PAL.steel, 12)
+    .box(0.18, 0.16, 0.22, 0.55, 0.68, 0.5, PAL.dark).box(0.08, 0.1, 0.2, 0.6, 0.76, 0.5, 0x0e0f11).py(1.6, 0.012, -1.0, 1.4, 0.7, PAL.black, 5);
+  for (const sd of [-1, 1]) for (let i = 0; i < 3; i++) t.px(0.28, 0.045, 0.3 + i * 0.17, 0.55, sd * 0.93, PAL.dark, 7).box(0.28, 0.07, 0.07, -1.1 + i * 0.4, 0.2, sd * 0.94, 0x4a5230);
+  if (heavy) {
+    [0.34, -0.34].forEach(z => { t.px(3.0, 0.1, 2.65, 0.4, z, PAL.dark, 12).px(0.6, 0.15, 2.3, 0.4, z, PAL.steel, 10).px(0.3, 0.12, 4.0, 0.4, z, PAL.dark, 10); });
+    for (let j = 0; j < 4; j++) { t.box(0.07, 0.22, 0.22, 1.12, 0.52, -0.6 + j * 0.4, 0x5b6470); }
+  } else {
+    t.px(2.8, 0.095, 2.55, 0.4, 0, PAL.dark, 12).px(0.6, 0.15, 2.4, 0.4, 0, PAL.steel, 10).px(0.3, 0.125, 3.9, 0.4, 0, PAL.dark, 10).px(0.04, 0.07, 4.05, 0.4, 0, 0x0e0f11, 8).px(0.6, 0.045, 1.5, 0.22, 0.28, PAL.black, 6);
+  }
+  return { b, t, tp: [-0.1 * s, 1.3 * s, 0] };
+}
+
+// ---------- TRUK PASOK ----------
+function truckModel() {
+  const b = new PB(), CAB = PAL.steel, DK = 0x2a2d31;
+  // sasis & roda
+  b.box(4.1, 0.2, 0.26, 0, 0.62, 0.55, DK).box(4.1, 0.2, 0.26, 0, 0.62, -0.55, DK).box(3.9, 0.12, 1.5, 0, 0.78, 0, 0x34383d).cyl(0.16, 0.16, 1.7, 0.8, 0.55, 0, DK, 8, Math.PI / 2, 0).cyl(0.16, 0.16, 1.7, -1.5, 0.55, 0, DK, 8, Math.PI / 2, 0);
+  [[1.55, 1.0], [1.55, -1.0], [-0.5, 1.0], [-0.5, -1.0], [-1.5, 1.0], [-1.5, -1.0]].forEach(w => { b.tire(0.5, 0.45, w[0], 0.5, w[1]); b.fender(0.5, 0.5, w[0], 0.5, w[1], CAB); });
+  // kabin & kap
+  b.prof([[-0.6, 0.85], [-0.6, 1.95], [0.35, 2.0], [0.7, 1.55], [0.8, 1.45], [1.75, 1.35], [2.3, 1.2], [2.38, 0.95], [2.3, 0.78]], 1.7, 0, 0, 0, CAB, 0.1);
+  b.box(0.06, 0.5, 1.5, 2.4, 0.97, 0, PAL.black).box(0.07, 0.14, 1.4, 2.41, 1.1, 0, 0x16191c).lamp(2.4, 1.05, 0.62, 0.11).lamp(2.4, 1.05, -0.62, 0.11).box(0.36, 0.14, 1.9, 2.4, 0.74, 0, DK).box(0.4, 0.1, 1.9, 2.4, 0.64, 0, 0x1a1c1f)
+    .tilt(0.08, 0.62, 1.45, 0.58, 1.72, 0, PAL.glass, 0, 0, 0.3).box(0.5, 0.4, 0.05, 0.1, 1.62, 0.86, PAL.glass).box(0.5, 0.4, 0.05, 0.1, 1.62, -0.86, PAL.glass).box(0.9, 0.08, 1.9, 0.0, 1.98, 0, 'T')
+    .box(0.12, 0.1, 1.2, 0.4, 2.04, 0, 0xffa020).box(0.1, 0.25, 0.3, 0.95, 1.55, 1.0, PAL.dark).box(0.1, 0.25, 0.3, 0.95, 1.55, -1.0, PAL.dark).box(0.25, 0.15, 0.06, 0.9, 1.35, 0.9, PAL.light)
+    .cyl(0.06, 0.06, 1.0, 0.45, 2.3, 0.78, 0x2a2a2a, 8).cyl(0.1, 0.07, 0.1, 0.45, 2.85, 0.78, PAL.dark, 8).cyl(0.04, 0.04, 1.2, -0.52, 2.7, -0.7, PAL.black, 5);
+  // bak muatan: rangka + terpal melengkung + kristal pasokan
+  b.box(2.8, 0.12, 1.8, -1.1, 0.88, 0, 0x4a4036).box(2.8, 0.5, 0.1, -1.1, 1.18, 0.88, 0x6b5a3a).box(2.8, 0.5, 0.1, -1.1, 1.18, -0.88, 0x6b5a3a).box(0.1, 0.5, 1.8, -2.45, 1.18, 0, 0x6b5a3a).box(0.1, 0.5, 1.8, 0.28, 1.18, 0, 'T');
+  const tp = new THREE.CylinderGeometry(0.88, 0.88, 1.9, 14, 1, true, 0, Math.PI); tp.rotateX(Math.PI / 2); tp.scale(1, 0.55, 1); b.add(tp, -1.0, 1.4, 0, 0x7d6c48, 0, 0, 0);
+  [[-0.3, 0.45], [0.2, -0.4], [-1.0, 0.2], [-1.6, -0.35], [-1.3, 0.55]].forEach((p, i) => b.cone(0.18 + i * 0.015, 0.7 + (i % 2) * 0.25, p[0] - 0.4, 1.7 + (i % 2) * 0.05, p[1], 0x45c8e8, 6));
+  b.box(0.12, 0.2, 1.7, -2.5, 0.7, 0, PAL.dark).box(0.05, 0.1, 0.2, -2.55, 0.85, 0.7, 0xcc2020).box(0.05, 0.1, 0.2, -2.55, 0.85, -0.7, 0xcc2020).pz(1.0, 0.25, 0.1, 1.05, 1.0, PAL.steel, 10).box(0.5, 0.25, 0.5, -0.4, 0.9, 1.1, 0x4a4036);
+  return { b };
+}
+function builderModel() {
+  const b = new PB(), Y = 0xe8b21c, DK = 0x2a2d31;
+  b.box(4.1, 0.2, 0.26, 0, 0.62, 0.55, DK).box(4.1, 0.2, 0.26, 0, 0.62, -0.55, DK).box(3.9, 0.12, 1.5, 0, 0.78, 0, 0x34383d);
+  [[1.55, 1.0], [1.55, -1.0], [-0.5, 1.0], [-0.5, -1.0], [-1.5, 1.0], [-1.5, -1.0]].forEach(w => { b.tire(0.5, 0.45, w[0], 0.5, w[1]); b.fender(0.5, 0.5, w[0], 0.5, w[1], Y); });
+  b.prof([[-0.6, 0.85], [-0.6, 2.0], [0.4, 2.05], [0.75, 1.6], [0.85, 1.45], [1.8, 1.35], [2.35, 1.2], [2.42, 0.95], [2.35, 0.78]], 1.75, 0.1, 0, 0, Y, 0.1);
+  b.box(0.06, 0.45, 1.5, 2.46, 0.97, 0, PAL.black).lamp(2.46, 1.05, 0.62, 0.11).lamp(2.46, 1.05, -0.62, 0.11).tilt(0.08, 0.66, 1.5, 0.7, 1.75, 0, PAL.glass, 0, 0, 0.3).box(0.55, 0.45, 0.05, 0.2, 1.65, 0.89, PAL.glass).box(0.55, 0.45, 0.05, 0.2, 1.65, -0.89, PAL.glass)
+    .box(1.0, 0.1, 1.9, 0.15, 2.08, 0, 'T').box(0.2, 0.12, 0.6, 0.15, 2.18, 0, 0xffa020).box(0.36, 0.14, 1.9, 2.45, 0.74, 0, DK);
+  // bak + derek 2 ruas
+  b.box(2.5, 0.12, 1.8, -1.1, 0.88, 0, 0x5a5a5e).box(2.5, 0.35, 0.1, -1.1, 1.1, 0.88, Y).box(2.5, 0.35, 0.1, -1.1, 1.1, -0.88, Y).box(0.1, 0.35, 1.8, -2.35, 1.1, 0, Y)
+    .cyl(0.42, 0.48, 0.5, -0.5, 1.2, 0, 0x3a3d42, 12).box(0.9, 0.3, 0.5, -1.6, 1.15, 0.0, 'T')
+    .limb([-0.5, 1.4, 0], [0.6, 3.0, 0], 0.17, 0.14, Y).limb([0.6, 3.0, 0], [1.9, 3.15, 0], 0.13, 0.1, Y).sph(0.16, 0.6, 3.0, 0, 0x2a2a2a, 8)
+    .limb([-0.3, 1.5, 0.22], [0.5, 2.7, 0.22], 0.05, 0.05, 0xb0b8c0).limb([-0.3, 1.5, -0.22], [0.5, 2.7, -0.22], 0.05, 0.05, 0xb0b8c0).limb([1.9, 3.15, 0], [1.9, 2.1, 0], 0.012, 0.012, 0x16191c, 5).box(0.35, 0.22, 0.25, 1.9, 2.0, 0, 0xffa020);
+  b.box(0.3, 0.4, 0.3, -2.2, 1.35, 0.7, 0xff6a20).box(0.3, 0.4, 0.3, -2.2, 1.35, -0.7, 0xff6a20).box(0.12, 0.2, 1.7, -2.5, 0.7, 0, PAL.dark);
+  return { b };
+}
+
+// ---------- JIP, ARTILERI, ANTI-UDARA ----------
+UMODEL.jip = function () {
+  const b = new PB(), B = PAL.steel, DK = 0x2a2d31;
+  [[1.35, 0.95], [1.35, -0.95], [-1.25, 0.95], [-1.25, -0.95]].forEach(w => { b.tire(0.48, 0.38, w[0], 0.48, w[1]); b.fender(0.48, 0.42, w[0], 0.48, w[1], B); });
+  b.prof([[-1.75, 0.55], [-1.75, 1.15], [-0.9, 1.2], [-0.6, 1.0], [0.4, 1.0], [0.55, 1.15], [1.55, 1.05], [1.95, 0.9], [1.95, 0.62]], 1.8, 0, 0, 0, B, 0.1);
+  b.box(0.06, 0.4, 1.5, 1.98, 0.8, 0, PAL.black).lamp(1.98, 0.88, 0.62, 0.1).lamp(1.98, 0.88, -0.62, 0.1).box(0.2, 0.18, 1.9, 2.0, 0.55, 0, DK).box(0.5, 0.06, 1.45, 0.1, 1.02, 0, DK).box(1.2, 0.05, 0.3, 1.2, 1.06, 0.0, 'T');
+  b.tilt(0.08, 0.55, 1.5, 0.5, 1.3, 0, PAL.glass, 0, 0, 0.35);
+  for (const sd of [-1, 1]) b.limb([0.2, 1.0, sd * 0.78], [0.5, 1.8, sd * 0.78], 0.04, 0.04, PAL.dark).limb([-1.45, 1.1, sd * 0.78], [-1.45, 1.85, sd * 0.78], 0.04, 0.04, PAL.dark).limb([-1.45, 1.85, sd * 0.78], [0.5, 1.8, sd * 0.78], 0.035, 0.035, PAL.dark);
+  b.limb([-1.45, 1.85, 0.78], [-1.45, 1.85, -0.78], 0.035, 0.035, PAL.dark).limb([0.5, 1.8, 0.78], [0.5, 1.8, -0.78], 0.035, 0.035, PAL.dark)
+    .tire(0.42, 0.3, -1.95, 1.0, 0).box(0.22, 0.16, 0.4, -1.85, 0.5, 0.7, 0x4a5230).cyl(0.04, 0.04, 1.6, -1.2, 2.3, 0.85, PAL.black, 5)
+    .cyl(0.14, 0.16, 0.12, -0.4, 1.28, 0, DK, 12).px(0.7, 0.045, 0.15, 1.5, 0, PAL.black, 6).box(0.18, 0.18, 0.1, -0.05, 1.45, 0, PAL.dark).box(0.4, 0.3, 0.5, -0.8, 1.15, 0.0, 'T');
+  return { b };
+};
+UMODEL.artileri = function () {
+  const b = new PB(), t = new PB(), hull = 0x5a636d, arm = 0x6a7480, TR = 0x1b1d20, DK = 0x2a2d31;
+  b.prof([[-1.95, 0.45], [-2.0, 1.0], [-1.5, 1.15], [1.3, 1.15], [1.95, 0.8], [2.0, 0.5], [1.6, 0.4]], 2.0, 0, 0, 0, hull, 0.09);
+  for (const sd of [-1, 1]) {
+    b.track(4.0, 0.8, 0.55, 0, 0.0, sd * 1.25, TR).prof([[-1.9, 0], [-1.9, 0.06], [1.4, 0.06], [2.0, -0.04], [2.0, -0.08], [1.4, 0]], 0.7, 0, 0.88, sd * 1.25, arm, 0.03);
+    for (let i = 0; i < 6; i++) b.cyl(0.26, 0.26, 0.14, -1.45 + i * 0.58, 0.4, sd * 1.54, 0x3a3f46, 14, Math.PI / 2, 0).cyl(0.11, 0.11, 0.17, -1.45 + i * 0.58, 0.4, sd * 1.54, 0x8a929c, 8, Math.PI / 2, 0);
+    b.box(3.0, 0.3, 0.07, 0, 0.7, sd * 1.56, arm).box(3.0, 0.05, 0.075, 0, 0.75, sd * 1.56, 'T');
+  }
+  b.box(0.5, 0.9, 1.9, -2.1, 0.65, 0, DK).tilt(0.2, 0.8, 0.5, -2.45, 0.45, 0.6, arm, 0, 0, -0.5).tilt(0.2, 0.8, 0.5, -2.45, 0.45, -0.6, arm, 0, 0, -0.5).lamp(1.98, 0.62, 0.7, 0.09).lamp(1.98, 0.62, -0.7, 0.09)
+    .box(1.0, 0.07, 0.9, -1.3, 1.2, 0.5, 0x16191c).vent(-1.3, 1.22, 0.5, 0.9, 0.06, 0.7).py(2.0, 0.014, -1.6, 2.3, 0.8, PAL.black, 5).crate(1.0, 1.15, -0.6, 0.36, 0x4a5230);
+  t.prof([[-1.3, 0.0], [-1.3, 0.85], [-0.6, 1.0], [0.5, 0.95], [0.95, 0.55], [0.95, 0.0]], 1.8, 0, 0, 0, hull, 0.09);
+  t.cyl(1.0, 1.05, 0.12, 0, 0.06, 0, DK, 20).box(0.8, 0.04, 0.8, -0.5, 1.0, 0, 'T').cyl(0.4, 0.4, 0.5, 0.95, 0.55, 0, 0x39414a, 14, Math.PI / 2, 0).cyl(0.2, 0.22, 0.12, 0.2, 1.02, 0.5, PAL.steel, 10).dome(0.19, 0.2, 1.06, 0.5, PAL.steel)
+    .px(3.6, 0.17, 2.4, 0.75, 0, PAL.dark, 14).px(1.1, 0.24, 1.2, 0.75, 0, 0x39414a, 14).px(0.5, 0.22, 4.1, 0.75, 0, PAL.dark, 12).px(0.5, 0.15, 4.0, 0.75, 0, 0x16191c, 10).box(0.4, 0.6, 0.5, -1.4, 0.45, 0, 0x39414a);
+  return { b, t, tp: [-0.3, 1.2, 0] };
+};
+UMODEL.aa = function () {
+  const b = new PB(), t = new PB(), B = 0x6b7684, DK = 0x2a2d31;
+  [[1.35, 1.0], [1.35, -1.0], [-1.3, 1.0], [-1.3, -1.0]].forEach(w => { b.tire(0.5, 0.42, w[0], 0.5, w[1]); b.fender(0.5, 0.46, w[0], 0.5, w[1], B); });
+  b.prof([[-2.0, 0.6], [-2.0, 1.2], [-1.2, 1.25], [0.2, 1.25], [0.8, 1.55], [1.4, 1.5], [2.0, 1.05], [2.0, 0.68]], 1.9, 0, 0, 0, B, 0.1);
+  b.box(0.06, 0.35, 1.5, 2.02, 0.9, 0, PAL.black).lamp(2.02, 0.98, 0.65, 0.1).lamp(2.02, 0.98, -0.65, 0.1).box(0.3, 0.2, 2.0, 2.0, 0.62, 0, DK).box(0.5, 0.35, 0.06, 1.2, 1.55, 0.9, PAL.glass).box(0.5, 0.35, 0.06, 1.2, 1.55, -0.9, PAL.glass).box(1.2, 0.06, 1.5, 1.0, 1.82, 0, 'T')
+    .cyl(0.04, 0.04, 1.4, -1.6, 2.0, -0.8, PAL.black, 6).box(0.5, 0.5, 0.6, -1.5, 1.45, 0.5, 0x4a5230).tilt(0.14, 0.7, 0.3, -2.1, 0.55, 0.8, DK, 0, 0, 0.0);
+  t.cyl(0.8, 0.9, 0.16, 0, 0.08, 0, DK, 18).prof([[-0.7, 0.0], [-0.75, 0.55], [-0.2, 0.8], [0.5, 0.75], [0.8, 0.4], [0.8, 0.0]], 1.5, 0, 0.1, 0, B, 0.09).box(0.6, 0.04, 0.6, -0.1, 0.92, 0, 'T');
+  for (const z of [-0.42, 0.42]) { t.px(1.6, 0.06, 1.25, 0.58, z, PAL.dark, 8).px(1.6, 0.06, 1.25, 0.84, z, PAL.dark, 8).px(0.5, 0.1, 0.7, 0.58, z, PAL.steel, 8).px(0.5, 0.1, 0.7, 0.84, z, PAL.steel, 8); }
+  t.cyl(0.04, 0.04, 0.5, -0.6, 1.05, -0.5, PAL.black, 5).cyl(0.4, 0.05, 0.12, -0.6, 1.35, -0.5, 0xaab4be, 14, Math.PI / 2 * 0.3, 0).box(0.14, 0.14, 0.14, 0.9, 0.78, 0, 0xffffcc);
+  return { b, t, tp: [-0.2, 1.3, 0] };
+};
+Object.assign(UMODEL, { truk: truckModel, kontruksi: builderModel, tank() { return tankModel(false); }, tankberat() { return tankModel(true); } });
+
+// ---------- kendaraan faksi Korvane & Draveth ----------
+function _hull(b, H, A, TR, glow, len, wd) {
+  const L = len / 2;
+  b.prof([[-L, 0.45], [-L - 0.05, 0.95], [-L + 0.4, 1.1], [L * 0.45, 1.12], [L * 0.8, 0.95], [L + 0.05, 0.7], [L + 0.08, 0.5], [L - 0.3, 0.4]], wd, 0, 0, 0, H, 0.09);
+  b.prof([[-L + 0.1, 1.08], [-L + 0.8, 1.26], [0.2, 1.26], [0.55, 1.1]], wd - 0.25, 0, 0, 0, A, 0.06);
+  for (const sd of [-1, 1]) {
+    const z = sd * (wd / 2 + 0.3); b.track(len + 0.25, 0.85, 0.55, 0, 0, z, TR).prof([[-L, 0], [-L, 0.06], [L - 0.5, 0.06], [L + 0.1, -0.04], [L + 0.1, -0.08], [L - 0.5, 0]], 0.76, 0, 0.9, z, A, 0.03);
+    const n = Math.round(len / 0.62) - 1; for (let i = 0; i < n; i++) b.cyl(0.26, 0.26, 0.14, -L + 0.5 + i * (len - 1.0) / (n - 1), 0.42, z + sd * 0.3, 0x3a3f46, 14, Math.PI / 2, 0).cyl(0.11, 0.11, 0.17, -L + 0.5 + i * (len - 1.0) / (n - 1), 0.42, z + sd * 0.3, glow, 8, Math.PI / 2, 0);
+    b.box(len - 0.8, 0.32, 0.07, 0, 0.72, z + sd * 0.32, A).box(len - 0.8, 0.05, 0.075, 0, 0.78, z + sd * 0.32, 'T');
+  }
+}
+UMODEL.kubah = function () {
+  const b = new PB(), t = new PB(), H = 0x4a5a8a, A = 0x5a6aa0, D = 0x1c2036, G = 0x80e8ff;
+  _hull(b, H, A, D, G, 4.0, 1.9); b.cyl(1.05, 1.05, 0.05, 0, 0.3, 0, 0x40d0ff, 20).lamp(2.05, 0.65, 0.6, 0.09, G).lamp(2.05, 0.65, -0.6, 0.09, G);
+  t.cyl(0.95, 1.05, 0.2, 0, 0.1, 0, D, 18).dome(1.0, 0, 0.2, 0, A).cyl(1.06, 1.06, 0.07, 0, 0.5, 0, G, 22).cyl(1.0, 1.0, 0.1, 0, 0.65, 0, 'T', 20).px(2.6, 0.1, 2.1, 0.5, 0, D, 12).px(0.7, 0.16, 1.6, 0.5, 0, G, 10).sph(0.22, 3.4, 0.5, 0, 0x40d0ff, 10)
+    .box(0.5, 0.3, 0.7, -0.5, 1.0, 0.4, 0x2a2f4a).ell(0.3, 0.12, 0.3, 0.0, 1.25, 0, 0x40d0ff, 10);
+  return { b, t, tp: [-0.1, 1.2, 0] };
+};
+UMODEL.golem = function () {
+  const b = new PB(), t = new PB(), H = 0x3a4670, A = 0x5a6aa0, D = 0x1c2036; b.s = 1.28; t.s = 1.28;
+  _hull(b, H, A, D, 0x40d0ff, 4.2, 2.1); b.box(1.0, 0.6, 0.4, -0.5, 1.5, 1.05, 0x2a2f4a).box(1.0, 0.6, 0.4, -0.5, 1.5, -1.05, 0x2a2f4a).prof([[-0.2, 0], [0.5, 0.35], [1.3, 0.35], [1.7, 0]], 0.5, 0, 1.0, 0.7, 0x80e8ff, 0.04).prof([[-0.2, 0], [0.5, 0.35], [1.3, 0.35], [1.7, 0]], 0.5, 0, 1.0, -0.7, 0x80e8ff, 0.04);
+  t.cyl(1.0, 1.1, 0.2, 0, 0.1, 0, D, 18).prof([[-1.0, 0.1], [-1.05, 0.85], [-0.2, 1.05], [0.7, 0.95], [1.15, 0.5], [1.15, 0.1]], 1.9, 0, 0, 0, H, 0.1).box(1.3, 0.06, 1.3, -0.2, 1.05, 0, 'T')
+    .px(2.6, 0.13, 2.5, 0.65, 0.4, D, 12).px(2.6, 0.13, 2.5, 0.65, -0.4, D, 12).px(0.7, 0.2, 2.1, 0.65, 0.4, A, 10).px(0.7, 0.2, 2.1, 0.65, -0.4, A, 10).ell(0.32, 0.32, 0.32, -0.5, 1.2, 0, 0x80e8ff, 10);
+  return { b, t, tp: [-0.1 * 1.28, 1.35 * 1.28, 0] };
+};
+UMODEL.gelombang = function () {
+  const b = new PB(), t = new PB(), H = 0x4a5a8a, D = 0x1c2036;
+  _hull(b, H, 0x5a6aa0, D, 0x80e8ff, 3.9, 1.9); b.cyl(0.9, 0.9, 0.05, 0, 0.3, 0, 0x40d0ff, 18);
+  t.cyl(0.8, 0.9, 0.3, 0, 0.15, 0, D, 16).prof([[-0.8, 0.2], [-0.85, 0.75], [-0.1, 0.9], [0.8, 0.7], [0.85, 0.2]], 1.5, 0, 0, 0, H, 0.09).px(3.6, 0.13, 2.2, 0.75, 0, 0x2a2f4a, 12);
+  for (let i = 0; i < 5; i++) t.cyl(0.27, 0.27, 0.12, 0.8 + i * 0.5, 0.75, 0, i % 2 ? 0x80e8ff : 0x40d0ff, 14, 0, Math.PI / 2);
+  t.box(0.6, 0.3, 0.6, -0.5, 1.0, 0, 'T').ell(0.26, 0.26, 0.26, 3.9, 0.75, 0, 0xffffff, 10);
+  return { b, t, tp: [-0.2, 1.2, 0] };
+};
+UMODEL.penyapu = function () {
+  const b = new PB(), t = new PB(), H = 0x4a5a8a, D = 0x1c2036;
+  _hull(b, H, 0x5a6aa0, D, 0x80e8ff, 3.7, 1.9);
+  t.cyl(0.7, 0.8, 0.25, 0, 0.12, 0, D, 16).prof([[-0.65, 0.1], [-0.7, 0.55], [-0.1, 0.7], [0.6, 0.5], [0.65, 0.1]], 1.3, 0, 0, 0, H, 0.08).box(0.6, 0.06, 0.6, -0.2, 0.72, 0, 'T');
+  [[0.4, 0.5], [0.4, -0.5], [-0.4, 0]].forEach(p => { t.py(1.6, 0.06, p[0], 1.5, p[1], D, 8).ell(0.17, 0.17, 0.17, p[0], 2.4, p[1], 0x80e8ff, 8).cyl(0.26, 0.26, 0.04, p[0], 1.8, p[1], 0x40d0ff, 12); });
+  return { b, t, tp: [-0.1, 1.25, 0] };
+};
+function buggyModel() {
+  const b = new PB(), t = new PB(), Y = 0xd8a020, DK = 0x2a2d31;
+  [[1.2, 1.0], [1.2, -1.0], [-1.2, 1.0], [-1.2, -1.0]].forEach(w => { b.tire(0.55, 0.42, w[0], 0.55, w[1]); b.fender(0.55, 0.45, w[0], 0.55, w[1], PAL.steel); });
+  b.prof([[-1.6, 0.6], [-1.6, 1.05], [-0.6, 1.1], [0.2, 0.95], [1.2, 1.0], [1.7, 0.85], [1.7, 0.62]], 1.6, 0, 0, 0, PAL.steel, 0.1).box(1.2, 0.08, 1.1, -0.4, 1.12, 0, 'T').box(0.2, 0.2, 1.4, 1.75, 0.8, 0, DK).lamp(1.72, 0.95, 0.55, 0.1).lamp(1.72, 0.95, -0.55, 0.1);
+  for (const sd of [-1, 1]) { b.limb([0.3, 1.05, sd * 0.8], [0.1, 2.1, sd * 0.7], 0.045, 0.045, Y).limb([-1.3, 1.05, sd * 0.8], [-1.1, 2.1, sd * 0.7], 0.045, 0.045, Y).limb([0.1, 2.1, sd * 0.7], [-1.1, 2.1, sd * 0.7], 0.045, 0.045, Y); }
+  b.limb([0.1, 2.1, 0.7], [0.1, 2.1, -0.7], 0.045, 0.045, Y).limb([-1.1, 2.1, 0.7], [-1.1, 2.1, -0.7], 0.045, 0.045, Y).tilt(0.08, 0.5, 1.3, 0.75, 1.4, 0, PAL.glass, 0, 0, 0.5).cyl(0.04, 0.04, 1.6, -1.4, 2.3, 0.8, PAL.black, 5).tire(0.42, 0.3, -1.9, 1.0, 0);
+  t.box(0.9, 0.4, 0.9, 0, 0.2, 0, PAL.steel).px(1.1, 0.07, 0.75, 0.3, 0.2, PAL.dark, 8).px(1.1, 0.07, 0.75, 0.3, -0.2, PAL.dark, 8).box(0.7, 0.1, 0.1, -0.1, 0.5, 0.0, 'T');
+  return { b, t, tp: [-0.7, 1.15, 0] };
+}
+function perusakModel() {
+  const b = new PB(), t = new PB(), H = 0x5c6772, A = 0x6a7480, DK = 0x2a2d31;
+  [[1.45, 1.05], [1.45, -1.05], [0, 1.05], [0, -1.05], [-1.45, 1.05], [-1.45, -1.05]].forEach(w => { b.tire(0.52, 0.45, w[0], 0.52, w[1]); b.fender(0.52, 0.48, w[0], 0.52, w[1], A); });
+  b.prof([[-2.0, 0.6], [-2.0, 1.2], [-1.3, 1.3], [0.9, 1.3], [1.7, 1.0], [2.1, 0.85], [2.1, 0.62]], 1.9, 0, 0, 0, H, 0.1).prof([[-1.8, 1.25], [-1.1, 1.45], [0.3, 1.45], [0.6, 1.28]], 1.7, 0, 0, 0, A, 0.07)
+    .box(0.1, 0.3, 1.5, 2.12, 0.82, 0, PAL.black).lamp(2.1, 0.9, 0.7, 0.1).lamp(2.1, 0.9, -0.7, 0.1).box(0.3, 0.2, 2.0, 2.1, 0.64, 0, DK).box(2.8, 0.1, 0.12, -0.1, 1.0, 1.0, 'T').box(2.8, 0.1, 0.12, -0.1, 1.0, -1.0, 'T')
+    .tilt(0.1, 0.5, 0.8, -0.4, 1.0, 1.0, 0x7a6a50, 0, 0.3, 0.1).tilt(0.1, 0.5, 0.8, 0.9, 1.0, -1.0, 0x7a6a50, 0, -0.3, 0.1).box(0.5, 0.4, 0.5, -1.7, 1.55, 0.5, 0x4a5230).py(2.2, 0.013, -1.7, 2.4, -0.8, PAL.black, 5);
+  t.prof([[-0.7, 0.0], [-0.75, 0.45], [-0.1, 0.62], [0.6, 0.5], [0.8, 0.2], [0.8, 0.0]], 1.5, 0, 0, 0, A, 0.09).px(2.3, 0.11, 1.2, 0.3, 0, DK, 10).cyl(0.17, 0.17, 0.4, 2.4, 0.3, 0, DK, 10, 0, Math.PI / 2).cyl(0.2, 0.2, 0.1, -0.2, 0.62, 0.3, PAL.steel, 10).box(0.4, 0.06, 0.4, -0.2, 0.66, -0.2, 'T');
+  return { b, t, tp: [-0.1, 1.5, 0] };
 }
 
 // ---- 70_ui.js ----
@@ -10538,7 +10750,15 @@ function toastUI(msg, tone) {
     const bar = old.querySelector('.tb'), nb = bar.cloneNode(); bar.replaceWith(nb); clearTimeout(old._t); old._t = setTimeout(() => dropToast(old), dur); return;
   }
   const d = document.createElement('div'); d.className = 'toast ' + tn + (n.jump ? ' clk' : ''); d.dataset.key = key; d.style.setProperty('--d', dur + 'ms');
-  d.innerHTML = '<div class="ti">' + n.ic + '</div><div class="tx"><b>' + n.title + '</b><span>' + n.text + '</span></div><div class="tn"></div><i class="tb"></i>';
+  let tic = n.ic, pic = false;
+  try {
+    const mm = /^(.+?) siap( dipasang)?$/.exec(String(msg));
+    if (mm) {
+      let hit = null; for (const k in BLDS) if (BLDS[k].name === mm[1]) hit = ['b', k]; for (const k in UNITS) if (UNITS[k].name === mm[1]) hit = ['u', k];
+      if (hit) { const h = thumbHTML(hit[0], hit[1], ME, null); if (h) { tic = h; pic = true; } }
+    }
+  } catch (e) { }
+  d.innerHTML = '<div class="ti' + (pic ? ' pic' : '') + '">' + tic + '</div><div class="tx"><b>' + n.title + '</b><span>' + n.text + '</span></div><div class="tn"></div><i class="tb"></i>';
   if (n.jump) d.onclick = () => { if (R.lastAlert) { R.cam3.x = R.lastAlert.x; R.cam3.z = R.lastAlert.z; } dropToast(d); };
   w.appendChild(d); d._t = setTimeout(() => dropToast(d), dur);
   { const live = [...w.children].filter(c => !c.classList.contains('out')); while (live.length > 4) dropToast(live.shift()); }

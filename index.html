@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Triarch Front V.1.42</title>
+<title>Triarch Front V.1.43</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><meta name="theme-color" content="#070d15">
 <style>:root{--bg:#070b10;--ac:#43c6ff;--ac2:#ffb347;--tx:#e8f0f8;--mut:#8ea4ba;--bd:rgba(120,190,255,.22);--ok:#5ee08a;--bad:#ff6b6b;--warn:#ffcf4d;--epic:#c58bff;--gold:#ffd76a;
 --gl:linear-gradient(180deg,rgba(28,42,60,.74),rgba(9,15,23,.78))}
@@ -81,7 +81,23 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 .gtabs{display:flex;gap:5px;flex-wrap:wrap}.gt{padding:6px 12px;border-radius:16px;border:1px solid var(--bd);background:rgba(255,255,255,.05);color:var(--tx);cursor:pointer;font:inherit;transition:.12s}.gt:hover{border-color:var(--ac)}.gt.on{background:linear-gradient(180deg,rgba(67,198,255,.4),rgba(67,198,255,.1));border-color:var(--ac)}
 .gbody{max-height:58vh;overflow:auto;padding-right:6px;line-height:1.5}.gbody table{border-collapse:collapse;width:100%}.gbody td,.gbody th{border-bottom:1px solid var(--bd);padding:5px 6px;text-align:left;font-size:13px;vertical-align:top}.gbody th{color:var(--ac)}
 .stat{display:grid;grid-template-columns:1fr auto auto;gap:4px 18px}.stat b{color:var(--ac2)}
-.loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(5,8,12,.9);font-size:18px;z-index:80}
+
+.loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 40%,rgb(18,34,52),rgb(4,7,11) 70%);font-size:14px;z-index:80;transition:opacity .45s;color:var(--tx)}
+.loading.out{opacity:0;pointer-events:none}
+.ld-box{position:relative;width:min(520px,92vw);padding:26px 28px 20px;border-radius:12px;background:var(--gl);border:1px solid var(--bd);box-shadow:0 14px 44px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);text-align:center;animation:tin .5s ease}
+.ld-box:before,.ld-box:after{content:'';position:absolute;width:26px;height:26px;border:2px solid var(--ac2);opacity:.9}
+.ld-box:before{left:-7px;top:-7px;border-right:none;border-bottom:none}.ld-box:after{right:-7px;bottom:-7px;border-left:none;border-top:none}
+.ld-logo{line-height:1;margin-bottom:12px}.ld-logo span{display:block;font-size:34px;font-weight:900;letter-spacing:.14em;background:linear-gradient(180deg,#fff,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(67,198,255,.5))}
+.ld-logo b{display:block;font-size:22px;letter-spacing:.5em;margin-top:4px;color:var(--ac2);text-indent:.5em;text-shadow:0 0 12px rgba(255,179,71,.45)}
+.ld-mode{font-size:13px;letter-spacing:.16em;color:var(--ac);margin:6px 0 10px;font-weight:700}
+.ld-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px}.ld-chips i{font-style:normal;font-size:11.5px;padding:3px 10px;border-radius:99px;border:1px solid var(--bd);background:rgba(255,255,255,.06);color:var(--tx)}
+.ld-bar{height:8px;border-radius:5px;background:rgba(255,255,255,.1);overflow:hidden;box-shadow:inset 0 0 6px rgba(0,0,0,.6)}
+.ld-bar u{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,var(--ac),#9be4ff,var(--ac2));box-shadow:0 0 12px rgba(67,198,255,.7);transition:width .5s cubic-bezier(.3,.8,.3,1)}
+.ld-row{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:12.5px;color:var(--mut);text-align:left}.ld-row span:nth-child(2){flex:1}.ld-row em{font-style:normal;color:var(--ac);font-weight:700}
+.ld-spin{width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.18);border-top-color:var(--ac);animation:ldspin .8s linear infinite}@keyframes ldspin{to{transform:rotate(360deg)}}
+.ld-tip{margin-top:16px;padding-top:12px;border-top:1px solid var(--bd);font-size:12.5px;line-height:1.45;color:var(--tx)}.ld-tip small{color:var(--ac2);font-weight:800;letter-spacing:.12em;margin-right:4px}
+.ld-ver{margin-top:10px;font-size:10.5px;letter-spacing:.2em;color:var(--mut)}
+
 @media (max-width:900px){#touchbar{bottom:166px}#side{width:196px;top:56px}#mm-wrap{width:152px}#mm{width:140px;height:140px}#selpanel{left:170px;right:212px}.card{min-height:62px}.card .ci{font-size:22px}#topbar{gap:5px;font-size:12px}.tb-item{padding:2px 6px}#tb-name{display:none}#toasts{top:56px}}
 @media (max-height:520px){#touchbar{bottom:150px}#side{max-height:calc(100% - 64px)}#mm-wrap{width:132px}#mm{width:120px;height:120px}.card .ci{display:none}.card{min-height:44px}#banner{top:14%}#banner .bi{font-size:28px}}
 .cursor-attack{cursor:crosshair}
@@ -411,7 +427,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 </div>
 <div id="tip" class="glass hidden"></div>
 <div id="screens"></div><div id="veil"></div>
-<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.42 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
+<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.43 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -6280,7 +6296,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 'use strict';
 let ME = 0; // indeks tim milik pemain di perangkat ini (multiplayer: 0 = tuan rumah, 1 = tamu)
 // ===== TRIARCH FRONT - konfigurasi & data =====
-const VERSION = 'V.1.42';
+const VERSION = 'V.1.43';
 const TITLE = 'TRIARCH FRONT';
 const TILE = 2, MAPN = 192, WORLD = TILE * MAPN, MAPK = MAPN / 96;
 const SIM_DT = 1 / 30;
@@ -6754,6 +6770,7 @@ function newTeamStats() { return { built: 0, lost: 0, killed: 0, bblt: 0, blost:
 function newGame(o) {
   const M = genMap(o.seed || ((Math.random() * 1e9) | 0), o.map || 0, (o.pos && o.pos.some(i => i > 1)) ? 4 : (o.teams || 2));
   if (o.pos) M.starts = o.pos.map(i => M.starts[i]).concat(M.starts.filter((_, i) => !o.pos.includes(i)));
+  if (o.mode === 'survival') survivalMap(M);
   S = { ver: 1, wave: 0, maxWave: o.mode === 'survival' ? 99 : (o.maxWave || 15), surviveT: o.mode === 'survival' ? (o.duration || 900) : 0, nextWave: o.mode === 'survival' ? 120 : 150, map: o.map || 0, seed: M.seed, tick: 0, time: 0, nextId: 1, ents: [], byId: new Map(), piles: [], pileById: new Map(), proj: [], events: [],
     M, block: M.block.slice(), teams: [], vis: [], over: null, level: o.level || 'easy', mode: o.mode || 'skirmish', pathBudget: 0,
     tSec: 0, tFog: 0, tAI: 0, sched: [], rng: mulberry32(M.seed ^ 0x9e3779b9), playerName: o.playerName || 'Komandan', mp: !!o.mp, pos: o.pos || null };
@@ -7599,6 +7616,7 @@ function loadGame(o) {
   if (o.n !== MAPN) throw new Error('Save-LAMA: dibuat sebelum peta diperbesar (V.1.31), tidak kompatibel');
   const M = genMap(o.seed, o.map || 0, (o.pos && o.pos.some(i => i > 1)) ? 4 : o.teams.length);
   if (o.pos) M.starts = o.pos.map(i => M.starts[i]).concat(M.starts.filter((_, i) => !o.pos.includes(i)));
+  if (o.mode === 'survival' && o.surviveT) survivalMap(M);
   S = { ver: 1, map: o.map || 0, wave: o.wave || 0, maxWave: o.maxWave || 15, surviveT: o.surviveT || 0, nextWave: o.nextWave || 150, seed: M.seed, tick: o.tick, time: o.time, nextId: o.nextId, ents: [], byId: new Map(), piles: o.piles, pileById: new Map(), proj: [], events: [], M, block: M.block.slice(),
     teams: o.teams, vis: o.vis.map(s => b64.dec(s)), over: o.over || null, level: o.level, mode: o.mode, pathBudget: 0, tSec: 0, tFog: 0, tAI: 0, sched: o.sched || [], rng: mulberry32(M.seed ^ o.tick), playerName: o.playerName, pos: o.pos || null };
   for (const T of S.teams) { if (!T.structs) T.structs = T.structQ ? [T.structQ] : []; delete T.structQ; T.rp = T.rp || 0; T.powers = T.powers || {}; T.res = T.res || {}; if (T.resq === undefined) T.resq = null; }
@@ -7633,7 +7651,9 @@ function survivalTick(dt) {
     const scale = { easy: 1, medium: 1.2, hard: 1.45, brutal: 1.8 }[S.level] || 1, comp = waveComp(w, scale, S.teams[1].fac);
     const edges = [[48, 3], [48, 92], [3, 48], [92, 48], [5, 5], [90, 90], [5, 90], [90, 5]]; let best = edges[0], bd = -1;
     for (const e of edges) { const d = Math.hypot(tileCenter(e[0]) - cc.x, tileCenter(e[1]) - cc.z); if (d > bd && S.block[e[1] * MAPN + e[0]] === 0) { bd = d; best = e; } }
+    const P = S.M.pass && S.M.pass.ok ? S.M.pass : null;
     const ids = []; comp.forEach((ty, i) => { const a = rnd() * 6.283, r = 2 + Math.sqrt(rnd()) * 6; let x = clamp(tileCenter(best[0]) + Math.cos(a) * r, 3, WORLD - 3), z = clamp(tileCenter(best[1]) + Math.sin(a) * r, 3, WORLD - 3);
+      if (P && !(UNITS[ty].air)) { const al = (rnd() - 0.5) * 2 * 14, pp = (rnd() - 0.5) * 2 * 3.2 * TILE; x = P.sx - P.dx * al + (-P.dz) * pp; z = P.sz - P.dz * al + P.dx * pp; }
       const u = mkUnit(ty, 1, x, z); if (u) ids.push(u.id); });
     issue(1, ids, { t: 'amove', x: cc.x, z: cc.z });
     toast(0, '⚠ Gelombang ' + w + (S.surviveT ? '' : ' / ' + S.maxWave) + ' menyerang! (' + comp.length + ' musuh)', 'bad'); ev({ t: 'snd', n: 'alert', x: 0, z: 0, global: true });
@@ -7661,7 +7681,7 @@ const SURV_ARMY = {
 };
 function survivalBase(t) {
   const T = S.teams[t], F = T.fac || 'v', A = SURV_ARMY[F] || SURV_ARMY.v, cc = S.ents.find(e => !e.dead && e.k === 'b' && e.team === t && e.type === 'komando'); if (!cc) return;
-  const edge = survEdge(cc), ex = tileCenter(edge[0]) - cc.x, ez = tileCenter(edge[1]) - cc.z, el = Math.hypot(ex, ez) || 1, ux = ex / el, uz = ez / el, px = -uz, pz = ux;
+  const P = S.M.pass, edge = survEdge(cc), ex = tileCenter(edge[0]) - cc.x, ez = tileCenter(edge[1]) - cc.z, el = Math.hypot(ex, ez) || 1, ux = P ? P.dx : ex / el, uz = P ? P.dz : ez / el, px = -uz, pz = ux;
   const cx = cc.tx + 2.5, cz = cc.tz + 2.5, faceA = Math.atan2(uz, ux);
   const free = (type, tx, tz, m) => { const d = BLDS[type]; for (let z = tz - m; z < tz + d.h + m; z++) for (let x = tx - m; x < tx + d.w + m; x++) { if (x < 3 || z < 3 || x >= MAPN - 3 || z >= MAPN - 3 || S.block[z * MAPN + x] !== 0) return false; }
     const bx = (tx + d.w / 2) * TILE, bz = (tz + d.h / 2) * TILE; for (const p of S.piles) if (Math.hypot(p.x - bx, p.z - bz) < d.w * TILE / 2 + 3) return false; return true; };
@@ -7674,17 +7694,58 @@ function survivalBase(t) {
   put('gudang', -5, -15); put('gudang', -5, 15); put('penyulingan', -16, -9); put('penyulingan', -16, 9);
   put('barak', 0, -14); put('pabrik', 1, 14); put('teknologi', -14, 0); put('landasan', -3, 22);
   // pertahanan di sisi arah musuh
-  [-60, -36, -12, 12, 36, 60].forEach(g => { const r = g * Math.PI / 180; put(A.tw, 18 * Math.cos(r), 18 * Math.sin(r), 0); });
-  [-48, -24, 24, 48].forEach(g => { const r = g * Math.PI / 180; put(A.aa, 14 * Math.cos(r), 14 * Math.sin(r), 0); });
+  if (P) {   // pertahanan di mulut lorong: dua sisi, jalur tengah dibiarkan terbuka sebagai kill-zone
+    [-14, -10, -6.5, 6.5, 10, 14].forEach((p, i) => put(A.tw, P.R - 9 - (i % 2) * 3, p, 0));
+    [-9, -4.5, 4.5, 9].forEach(p => put(A.aa, P.R - 15, p, 0));
+  } else {
+    [-60, -36, -12, 12, 36, 60].forEach(g => { const r = g * Math.PI / 180; put(A.tw, 18 * Math.cos(r), 18 * Math.sin(r), 0); });
+    [-48, -24, 24, 48].forEach(g => { const r = g * Math.PI / 180; put(A.aa, 14 * Math.cos(r), 14 * Math.sin(r), 0); });
+  }
   if (F === 'd') put('perisai', 5, 0);
   calcPower(); for (let i = 0; i < 8 && T.used > T.prod; i++) { put('listrik', -14 - i, -12 + i * 3); calcPower(); }
   // pasukan melingkar di depan markas
   const at = (a, p) => { for (let k = 0; k < 14; k++) { const x = cc.x + ux * (a + k * 0.7) * TILE + px * p * TILE, z = cc.z + uz * (a + k * 0.7) * TILE + pz * p * TILE; if (S.block[tOf(z) * MAPN + tOf(x)] === 0) return [x, z]; } return null; };
   const list = []; for (const [ty, n] of A.ground) for (let i = 0; i < n; i++) list.push(ty);
-  list.forEach((ty, i) => { const row = Math.floor(i / 8), col = i % 8, pos = at(9 + row * 2.6, (col - 3.5) * 3.2); if (!pos) return; const u = mkUnit(ty, t, pos[0], pos[1]); if (u) { u.face = u.pface = u.tface = faceA; u.hx = u.x; u.hz = u.z; } });
+  list.forEach((ty, i) => { const row = Math.floor(i / 8), col = i % 8, pos = at((P ? P.R - 20 : 9) + row * 2.6, (col - 3.5) * 3.2); if (!pos) return; const u = mkUnit(ty, t, pos[0], pos[1]); if (u) { u.face = u.pface = u.tface = faceA; u.hx = u.x; u.hz = u.z; } });
   const pad = S.ents.find(e => !e.dead && e.k === 'b' && e.team === t && e.type === 'landasan');
   for (const [ty, n] of A.air) for (let i = 0; i < n; i++) { const b = pad || cc, u = mkUnit(ty, t, b.x + (i - n / 2) * 1.5, b.z + 2); if (u) { u.face = u.pface = u.tface = faceA; if (pad) parkAssign(u); } }
   T.money = 6000;
+}
+
+// ----- medan Bertahan: kantong benteng bertembok batu dengan SATU jalur masuk (lorong) -----
+function survivalMap(M) {
+  if (M.pass) return M;
+  const dirs = [[1, 0], [0, -1], [-1, 0], [0, 1]], first = (M.seed & 1) ? 1 : 0, order = [dirs[first], dirs[1 - first], dirs[2], dirs[3]];
+  const inMap0 = (x, z) => x >= 4 && z >= 4 && x < MAPN - 4 && z < MAPN - 4, st0 = M.starts[0], cand = order.filter(d => { const ex = st0.tx + d[0] * 90, ez = st0.tz + d[1] * 90; return inMap0(ex, ez) && inMap0(ex - d[1] * 6, ez + d[0] * 6) && inMap0(ex + d[1] * 6, ez - d[0] * 6); });
+  if (!cand.length) cand.push(order[0]);
+  let best = null;
+  for (const d of cand) { const r = survivalTry(M, d); if (!best) best = r; if (r.pass.ok) { best = r; break; } }
+  Object.assign(M, best); return M;
+}
+function survivalTry(M0, pick) {
+  const M = { block: M0.block.slice(), cliff: M0.cliff ? M0.cliff.slice() : null, trees: M0.trees, rocks: M0.rocks, props: M0.props, starts: M0.starts, seed: M0.seed };
+  const N = MAPN, st = M.starts[0], cx = st.tx, cz = st.tz, R = 36, L = 54, rng = mulberry32(M.seed ^ 0x5bd1e995);
+  const inMap = (x, z) => x >= 4 && z >= 4 && x < N - 4 && z < N - 4;
+  const wallRocks = [], isFloor = (x, z, d) => { const a = (x - cx) * d[0] + (z - cz) * d[1], p = (x - cx) * -d[1] + (z - cz) * d[0]; return a >= R - 9 && a <= R + L + 6 && Math.abs(p) <= 4.2; };
+  const d = pick, px = -d[1], pz = d[0];
+  const block = M.block, cliff = M.cliff;
+  // 1) bersihkan lantai lorong dari pohon/batu/tebing/properti
+  const floorT = new Set(); for (let z = 1; z < N - 1; z++) for (let x = 1; x < N - 1; x++) if (isFloor(x, z, d)) { floorT.add(z * N + x); if (block[z * N + x] === 2) block[z * N + x] = 0; if (cliff) cliff[z * N + x] = 0; }
+  const keep = o => !floorT.has(Math.floor(o.z / TILE) * N + Math.floor(o.x / TILE));
+  M.trees = M.trees.filter(keep); M.rocks = M.rocks.filter(keep); M.props = M.props.filter(keep);
+  // 2) cincin tembok di sekeliling markas (kecuali mulut lorong) + dinding lorong
+  const wall = (x, z) => { if (x < 1 || z < 1 || x >= N - 1 || z >= N - 1 || floorT.has(z * N + x)) return; const i = z * N + x; if (block[i] !== 0) return; block[i] = 2; if (cliff) cliff[i] = 1; wallRocks.push({ x: tileCenter(x) + (rng() - 0.5) * 0.4, z: tileCenter(z) + (rng() - 0.5) * 0.4, s: 1.5 + rng() * 0.6, ry: rng() * 6.28 }); };
+  for (let z = cz - R - 3; z <= cz + R + 3; z++) for (let x = cx - R - 3; x <= cx + R + 3; x++) { const r = Math.hypot(x - cx, z - cz); if (r >= R - 0.2 && r <= R + 1.6) wall(x, z); }
+  for (let a = R - 6; a <= R + L + 6; a++) for (const s of [-1, 1]) for (let w = 0; w < 2; w++) wall(Math.round(cx + d[0] * a + px * s * (5 + w)), Math.round(cz + d[1] * a + pz * s * (5 + w)));
+  // ujung lorong ditutup (hanya pintu masuk musuh dari sini)
+  for (let w = -6; w <= 6; w++) for (let k = 0; k < 2; k++) wall(Math.round(cx + d[0] * (R + L + 6 + k) + px * w), Math.round(cz + d[1] * (R + L + 6 + k) + pz * w));
+  M.rocks = M.rocks.concat(wallRocks);
+  // 3) cek: titik awal ↔ titik muncul musuh terhubung?
+  const sx = Math.round(cx + d[0] * (R + L - 3)), sz = Math.round(cz + d[1] * (R + L - 3));
+  const seen = new Uint8Array(N * N), q = [cz * N + cx]; seen[q[0]] = 1;
+  for (let qi = 0; qi < q.length; qi++) { const c = q[qi], x = c % N, z = (c / N) | 0; for (const [ax, az] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const nx = x + ax, nz = z + az; if (nx < 0 || nz < 0 || nx >= N || nz >= N) continue; const ni = nz * N + nx; if (seen[ni] || block[ni]) continue; seen[ni] = 1; q.push(ni); } }
+  M.pass = { dx: d[0], dz: d[1], cx, cz, R, L, sx: tileCenter(sx), sz: tileCenter(sz), ok: !!seen[sz * N + sx] };
+  return { block: M.block, cliff: M.cliff, trees: M.trees, rocks: M.rocks, props: M.props, pass: M.pass };
 }
 
 // ---- 32_garrison.js ----
@@ -10886,7 +10947,7 @@ function screenMain() {
     '<div class="mm-menu">' + btn('m-skir', '⚔️ Skirmish (lawan AI)', 'pri') + (hasMatch() ? btn('m-cont', '▶️ Lanjutkan pertandingan') : '') + btn('m-surv', '🌊 Mode Bertahan') + btn('m-mp', '🌐 Multiplayer (2 pemain)') + btn('m-ars', '📚 Katalog Pasukan') +
     btn('m-tut', '🎓 Tutorial Interaktif') + btn('m-guide', '📖 Panduan') + btn('m-set', '⚙️ Pengaturan') + btn('m-about', 'ℹ️ Tentang & Kredit') + btn('m-fs', '⛶ Layar Penuh') + '</div></div>' +
     '<div class="mm-badge"><span class="star">★</span><div><b>' + (PROFILE.name || 'Komandan').replace(/</g, '') + '</b><small>' + st.matches + ' main · ' + st.wins + ' menang</small></div></div>' +
-    '<div class="mm-notes"><b>Baru di ' + VERSION + '</b>Mode Bertahan baru: markas siap tempur + pilih durasi · Tutorial interaktif · Prajurit & kendaraan lebih detail · Notifikasi bergambar · Bahasa & Akun pindah ke Pengaturan</div>', 'mm');
+    '<div class="mm-notes"><b>Baru di ' + VERSION + '</b>Mode Bertahan: benteng satu lorong + markas siap tempur · Layar loading baru · Tutorial interaktif · Model lebih detail</div>', 'mm');
   bind('m-ars', () => screenArsenal(screenMain));
   const nm = () => { const v = $('in-name').value.trim(); if (v) { PROFILE.name = v; saveProfile(); } return PROFILE.name || 'Komandan'; };
   $('in-name').onchange = nm;
@@ -10897,7 +10958,7 @@ function screenMain() {
 function screenSkirmish(mode) {
   const sv = mode === 'survival';
   showScreen('<div class="panel glass"><h2>' + (sv ? '🌊 Mode Bertahan' : 'Skirmish') + '</h2>' +
-    (sv ? '<div class="small">Tidak ada markas lawan: Kamu mulai dengan <b>markas lengkap yang sudah jadi</b>: pasukan, tank, heli/jet siaga, menara pertahanan dan anti-udara menghadap arah musuh, plus uang awal. Gelombang musuh menyerang dari tepi peta dan makin kuat. Bertahanlah sampai <b>waktu habis</b> untuk menang; kalah jika semua bangunan pentingmu hancur. Setiap gelombang memberi bantuan pasokan.</div>' : '') +
+    (sv ? '<div class="small">Tidak ada markas lawan: Markasmu berada di dalam <b>kantong benteng bertembok batu dengan SATU lorong masuk</b> — semua musuh darat harus lewat sana, jadi tahan di mulut lorong. Kamu mulai dengan <b>markas lengkap yang sudah jadi</b>: pasukan, tank, heli/jet siaga, menara pertahanan dan anti-udara menghadap arah musuh, plus uang awal. Gelombang musuh menyerang dari tepi peta dan makin kuat. Bertahanlah sampai <b>waktu habis</b> untuk menang; kalah jika semua bangunan pentingmu hancur. Setiap gelombang memberi bantuan pasokan.</div>' : '') +
     '<div class="row"><label>Peta</label><select id="s-map">' + MAPDEFS.map((m, i) => '<option value="' + i + '">' + m.name + '</option>').join('') + '</select></div><div class="small" id="s-mdesc"></div>' +
     (sv ? '<div class="row"><label>Faksimu</label><select id="s-fac"><option value="v">Vanthorn — seimbang, senjata super Badai Baja</option><option value="k">Korvane — serbu cepat, senjata super Serbuan Drone</option><option value="d">Draveth — benteng &amp; teknologi, senjata super Sinar Orbital</option></select></div>' : '') +
     (sv ? '' : '<div id="s-slots"></div>') +
@@ -11629,6 +11690,11 @@ Object.assign(I18N_EN, {
   'Lewati langkah': 'Skip step', 'Selesai': 'Done', 'Pemain baru?': 'New player?', 'Mau tutorial singkat (±3 menit) langkah demi langkah di pertandingan ini?': 'Want a short step-by-step tutorial (~3 min) in this match?', 'Tidak, terima kasih': 'No, thanks', 'Mulai tutorial': 'Start tutorial', 'Tutorial': 'Tutorial', '🎓 Tutorial Interaktif': '🎓 Interactive Tutorial'
 });
 
+Object.assign(I18N_EN, {
+  'Bangun Pembangkit Listrik lebih dulu — hampir semua bangunan butuh daya.': 'Build a Power Plant first — almost every building needs power.', 'Gudang Pasokan dekat kristal biru membuat truk bolak-balik lebih cepat.': 'A Supply Depot near the blue crystals makes trucks shuttle faster.', 'Tekan Shift saat klik kartu untuk mengantre 5 unit sekaligus.': 'Hold Shift while clicking a card to queue 5 units at once.', 'Jet Tempur menembakkan satu roket besar lalu kembali ke Pangkalan Udara untuk isi ulang.': 'Fighter Jets fire one big rocket, then return to the Air Base to reload.', 'Menara Anti-Udara wajib ada kalau musuh punya helikopter atau drone.': 'Build Anti-Air Towers if the enemy has helicopters or drones.', 'Klik bangunan produksi dulu — baru kartu unitnya muncul di panel kanan.': 'Click a production building first — only then do its unit cards appear on the right.', 'Penyulingan Pasokan memberi uang +6 per detik tanpa truk, asal dayanya cukup.': 'A Supply Refinery gives +6 money per second without trucks, as long as power is enough.', 'Klik kanan musuh untuk menyerang; klik kanan tanah untuk bergerak.': 'Right-click an enemy to attack; right-click the ground to move.', 'Jangan biarkan daya kurang: menara dan produksi berhenti saat listrik habis.': 'Keep power up: towers and production stop when the power runs out.', 'Di Mode Bertahan, jaga mulut lorong — semua musuh darat harus lewat sana.': 'In Survival mode, hold the mouth of the pass — every ground enemy must come through it.',
+  'PERTEMPURAN': 'BATTLE', 'MODE BERTAHAN': 'SURVIVAL MODE', 'TIPS': 'TIPS', 'Menyusun peta…': 'Building the map…', 'Menyiapkan markas & pasukan…': 'Preparing base & troops…', 'Membangun dunia 3D…': 'Building the 3D world…', 'Siap bertempur!': 'Ready for battle!', 'Memuat pertandingan…': 'Loading match…', 'Faksi: ': 'Faction: ', 'Lawan: ': 'Opponent: ', 'Peta: ': 'Map: ', 'pemain': 'players', 'Bertahan ': 'Survive ', ' menit': ' min'
+});
+
 // ---- 76_i18n.js ----
 'use strict';
 // ===== V.1.39: pilihan bahasa Indonesia / English (penerjemah teks DOM saat runtime) =====
@@ -11686,12 +11752,35 @@ function toggleLang() { I18N.set(I18N.lang === 'en' ? 'id' : 'en', true); }
 'use strict';
 // ===== HUD, minimap, overlay, loop, boot =====
 let mmBase = null, mmFog = null, mmFogCtx = null, mmFogImg = null;
-function showLoading(msg) { let d = document.querySelector('.loading'); if (!d) { d = document.createElement('div'); d.className = 'loading'; document.body.appendChild(d); } d.textContent = msg; }
-function hideLoading() { const d = document.querySelector('.loading'); if (d) d.remove(); }
+const LOAD_TIPS = ['Bangun Pembangkit Listrik lebih dulu — hampir semua bangunan butuh daya.', 'Gudang Pasokan dekat kristal biru membuat truk bolak-balik lebih cepat.', 'Tekan Shift saat klik kartu untuk mengantre 5 unit sekaligus.', 'Jet Tempur menembakkan satu roket besar lalu kembali ke Pangkalan Udara untuk isi ulang.', 'Menara Anti-Udara wajib ada kalau musuh punya helikopter atau drone.', 'Klik bangunan produksi dulu — baru kartu unitnya muncul di panel kanan.', 'Penyulingan Pasokan memberi uang +6 per detik tanpa truk, asal dayanya cukup.', 'Klik kanan musuh untuk menyerang; klik kanan tanah untuk bergerak.', 'Jangan biarkan daya kurang: menara dan produksi berhenti saat listrik habis.', 'Di Mode Bertahan, jaga mulut lorong — semua musuh darat harus lewat sana.'];
+let loadT0 = 0, loadTimer = 0;
+function showLoading(msg, info) {
+  clearTimeout(loadTimer); let d = document.querySelector('.loading'); if (d) d.remove(); loadT0 = performance.now();
+  d = document.createElement('div'); d.className = 'loading'; info = info || {};
+  d.innerHTML = '<div class="ld-box"><div class="ld-logo"><span>TRIARCH</span><b>FRONT</b></div><div class="ld-mode">' + (info.mode || 'Memuat') + '</div>' +
+    '<div class="ld-chips">' + (info.chips || []).map(c => '<i>' + c + '</i>').join('') + '</div>' +
+    '<div class="ld-bar"><u id="ld-fill"></u></div><div class="ld-row"><span class="ld-spin"></span><span id="ld-txt">' + msg + '</span><em id="ld-pct">0%</em></div>' +
+    '<div class="ld-tip"><small>TIPS</small> ' + LOAD_TIPS[Math.floor(Math.random() * LOAD_TIPS.length)] + '</div><div class="ld-ver">' + VERSION + '</div></div>';
+  document.body.appendChild(d); setLoad(6, msg);
+}
+function setLoad(pct, txt) { const f = document.getElementById('ld-fill'); if (!f) return; f.style.width = pct + '%'; const p = document.getElementById('ld-pct'); if (p) p.textContent = Math.round(pct) + '%'; if (txt) { const t = document.getElementById('ld-txt'); if (t) t.textContent = txt; } }
+function hideLoading() {
+  const d = document.querySelector('.loading'); if (!d) return; setLoad(100, 'Siap bertempur!');
+  const wait = Math.max(450, 2000 - (performance.now() - loadT0)); clearTimeout(loadTimer);
+  loadTimer = setTimeout(() => { d.classList.add('out'); loadTimer = setTimeout(() => d.remove(), 450); }, wait);
+}
+function loadInfo(o) {
+  const F = k => (FACTIONS[k] ? FACTIONS[k].name : 'Acak'), md = (MAPDEFS[o.map || 0] || MAPDEFS[0]).name, chips = [];
+  if (o.slots) { const me = o.slots.find(x => x.k !== 'off'); chips.push('Faksi: ' + (me && me.fac && me.fac !== 'r' ? F(me.fac) : 'Acak')); chips.push(o.slots.filter(x => x.k !== 'off').length + ' pemain'); }
+  else { chips.push('Faksi: ' + F(o.fac || 'v')); if (o.mode !== 'survival') chips.push('Lawan: ' + (o.afac && o.afac !== 'r' ? F(o.afac) : 'Acak')); }
+  chips.push('Peta: ' + md); if (o.mode === 'survival') chips.push('Bertahan ' + Math.round((o.duration || 900) / 60) + ' menit');
+  return { mode: o.mode === 'survival' ? '🌊 MODE BERTAHAN' : '⚔️ PERTEMPURAN', chips };
+}
 function startGame(o) {
-  if (NET.on) netEnd(); ME = 0; closeScreen(); showLoading('Menyusun peta…');
+  if (NET.on) netEnd(); ME = 0; closeScreen(); showLoading('Menyusun peta…', loadInfo(o));
   setTimeout(() => {
     try {
+      setLoad(28, 'Menyiapkan markas & pasukan…');
       let args;
       if (o.slots) {
         const act = o.slots.filter(x => x.k !== 'off'), rf = () => ['v', 'k', 'd'][Math.floor(Math.random() * 3)];
@@ -11703,11 +11792,11 @@ function startGame(o) {
         const rf = () => ['v', 'k', 'd'][Math.floor(Math.random() * 3)];
         args = { teams: 2, facs: [o.fac || 'v', o.afac && o.afac !== 'r' ? o.afac : rf()], cols: [TEAMPAL[0][1], TEAMPAL[1][1]], grp: [0, 1], level: o.level || 'easy' };
       }
-      newGame(Object.assign({ duration: o.duration, seed: o.seed || 0, map: o.map || 0, mode: o.mode || 'skirmish', playerName: PROFILE.name || 'Komandan' }, args)); afterStart(false);
+      newGame(Object.assign({ duration: o.duration, seed: o.seed || 0, map: o.map || 0, mode: o.mode || 'skirmish', playerName: PROFILE.name || 'Komandan' }, args)); setLoad(62, 'Membangun dunia 3D…');
+      setTimeout(() => { try { afterStart(false); } catch (e) { console.error(e); toastUI('Gagal memulai: ' + e.message, 'bad'); screenMain(); } hideLoading(); }, 50);
     }
-    catch (e) { console.error(e); toastUI('Gagal memulai: ' + e.message, 'bad'); screenMain(); }
-    hideLoading();
-  }, 40);
+    catch (e) { console.error(e); toastUI('Gagal memulai: ' + e.message, 'bad'); screenMain(); hideLoading(); }
+  }, 220);
 }
 function saveMatch() { try { localStorage.setItem('vf_match', JSON.stringify({ v: 1, ver: VERSION, game: serializeGame(), cam: R.cam3 })); return true; } catch (e) { return false; } }
 function loadMatch(o) { closeScreen(); showLoading('Memuat pertandingan…'); setTimeout(() => { try { loadGame(o.game); afterStart(true, o.cam); } catch (e) { console.error(e); toastUI(/^Save-LAMA/.test(e.message) ? e.message.slice(10) : 'Save tidak bisa dimuat', 'bad'); screenMain(); } hideLoading(); }, 40); }
@@ -12021,7 +12110,7 @@ function netLobbyMsg(m) {
   else if (m.t === 'start' && MPL.role === 'guest') mpStart(m.cfg, false);
 }
 function mpStart(cfg, host) {
-  MPL.started = true; ME = host ? 0 : 1; closeScreen(); showLoading('Menyusun peta…');
+  MPL.started = true; ME = host ? 0 : 1; closeScreen(); showLoading('Menyusun peta…', { mode: '🌐 MULTIPLAYER', chips: ['Peta: ' + (MAPDEFS[cfg.map || 0] || MAPDEFS[0]).name, '2 pemain'] });
   setTimeout(() => {
     try {
       newGame({ seed: cfg.seed, map: cfg.map, mp: true, facs: cfg.facs, names: cfg.names, mode: 'skirmish', level: 'easy', playerName: cfg.names[ME] });

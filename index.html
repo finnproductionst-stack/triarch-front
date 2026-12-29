@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Triarch Front V.1.44</title>
+<title>Triarch Front V.1.45</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><meta name="theme-color" content="#070d15">
 <style>:root{--bg:#070b10;--ac:#43c6ff;--ac2:#ffb347;--tx:#e8f0f8;--mut:#8ea4ba;--bd:rgba(120,190,255,.22);--ok:#5ee08a;--bad:#ff6b6b;--warn:#ffcf4d;--epic:#c58bff;--gold:#ffd76a;
 --gl:linear-gradient(180deg,rgba(28,42,60,.74),rgba(9,15,23,.78))}
@@ -399,6 +399,28 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 #tut .tu-b{display:flex;gap:8px;justify-content:flex-end}#tut button{font:inherit;font-size:12px;padding:5px 10px;border-radius:8px;border:1px solid var(--bd);background:rgba(255,255,255,.08);color:var(--tx);cursor:pointer}#tut button.pri{background:var(--ac);color:#06121a;border-color:transparent;font-weight:700}
 #tut .tu-h button{padding:0 6px;border:none;background:none;font-size:14px}
 @media (max-width:900px){#tut{top:104px;left:8px;width:min(250px,calc(100% - 230px));font-size:11.5px}}
+
+/* ===== V.1.45: tablet/HP — panel kanan ringkas & mentok kanan, tidak menutupi area pasang ===== */
+#rot.need{display:flex}
+#mode-x{margin-left:10px;padding:6px 12px;border-radius:8px;border:1px solid rgba(255,90,90,.8);background:rgba(255,70,70,.22);color:#fff;font-weight:700;font-size:13px;pointer-events:auto;cursor:pointer}
+#modeinfo{pointer-events:auto}
+@media (pointer:coarse){
+  :root{--sw:196px}
+  #side{right:0;padding:6px;gap:5px;border-radius:12px 0 0 12px;border-right:none}
+  #b-idle{right:0;border-radius:10px 0 0 10px}
+  #selpanel{right:calc(var(--sw) + 8px)}
+  #cards{gap:4px}.card{padding:5px 3px;border-radius:8px}.card .cn{font-size:10.5px;white-space:normal;line-height:1.1;min-height:2.2em;display:flex;align-items:center;justify-content:center}
+  #side-btns .btn{padding:6px 4px;font-size:11px}
+}
+@media (pointer:coarse) and (max-height:520px){:root{--sw:158px}.card .ci,.card .ci img.th{display:flex;height:34px;width:34px}.card{min-height:58px}}
+
+/* notif putar layar: popup mengambang di atas selama beberapa detik */
+#rot{inset:auto;left:50%;top:10px;bottom:auto;transform:translate(-50%,-140%);width:min(94vw,440px);flex-direction:row;gap:10px;padding:10px 12px;border-radius:14px;text-align:left;background:var(--gl);backdrop-filter:blur(10px);border:1px solid var(--bd);border-left:4px solid var(--ac2);box-shadow:0 10px 30px rgba(0,0,0,.55);display:flex;opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,1.2,.4,1),opacity .3s;z-index:99}
+#rot.need{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+#rot .ph{font-size:30px;animation:rotp 2.2s ease-in-out infinite}#rot .rt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}#rot .rt b{font-size:14px}#rot .rt span{font-size:11.5px;opacity:.8;line-height:1.3}
+#rot button{padding:6px 10px;font-size:12px;white-space:nowrap}#rot .sk{padding:6px 9px;opacity:.8;border:1px solid var(--bd);background:rgba(255,255,255,.08)}
+@media (pointer:coarse){#selinfo .small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
+@media (pointer:coarse) and (max-height:520px){#selpanel{padding:4px 8px;min-height:0;gap:8px}#selinfo .small{-webkit-line-clamp:1;font-size:10.5px}#selinfo b{font-size:12px}#selinfo .hpbar{margin:2px 0}#cmds{min-width:0;gap:3px}#cmds .btn{padding:3px 5px;font-size:10.5px}}
 </style></head>
 <body><div id="intro"><video playsinline preload="none"></video><div class="iv-gate"><div class="iv-gl">TRIARCH FRONT</div><button class="iv-go" id="iv-go" disabled>MEMUAT…</button><div class="iv-gs">dengan suara</div></div><button class="iv-skip" id="iv-skip">LEWATI ›</button></div>
 <canvas id="gl"></canvas><canvas id="ov"></canvas>
@@ -427,7 +449,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 </div>
 <div id="tip" class="glass hidden"></div>
 <div id="screens"></div><div id="veil"></div>
-<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.44 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
+<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.45 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -6296,7 +6318,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 'use strict';
 let ME = 0; // indeks tim milik pemain di perangkat ini (multiplayer: 0 = tuan rumah, 1 = tamu)
 // ===== TRIARCH FRONT - konfigurasi & data =====
-const VERSION = 'V.1.44';
+const VERSION = 'V.1.45';
 const TITLE = 'TRIARCH FRONT';
 const TILE = 2, MAPN = 192, WORLD = TILE * MAPN, MAPK = MAPN / 96;
 const SIM_DT = 1 / 30;
@@ -10968,7 +10990,7 @@ function screenMain() {
     '<div class="mm-menu">' + btn('m-skir', '⚔️ Skirmish (lawan AI)', 'pri') + (hasMatch() ? btn('m-cont', '▶️ Lanjutkan pertandingan') : '') + btn('m-surv', '🌊 Mode Bertahan') + btn('m-mp', '🌐 Multiplayer (2 pemain)') + btn('m-ars', '📚 Katalog Pasukan') +
     btn('m-tut', '🎓 Tutorial Interaktif') + btn('m-guide', '📖 Panduan') + btn('m-set', '⚙️ Pengaturan') + btn('m-about', 'ℹ️ Tentang & Kredit') + btn('m-fs', '⛶ Layar Penuh') + '</div></div>' +
     '<div class="mm-badge"><span class="star">★</span><div><b>' + (PROFILE.name || 'Komandan').replace(/</g, '') + '</b><small>' + st.matches + ' main · ' + st.wins + ' menang</small></div></div>' +
-    '<div class="mm-notes"><b>Baru di ' + VERSION + '</b>Kamera tidak menampilkan area kosong di tepi peta · Kursor panah arah saat geser peta · Mode Bertahan satu lorong · Layar loading baru</div>', 'mm');
+    '<div class="mm-notes"><b>Baru di ' + VERSION + '</b>Kode multiplayer jadi pendek (±114 huruf) · Panel tablet/HP lebih ringkas · Notif putar layar mengambang · Kamera tepi peta · Mode Bertahan satu lorong</div>', 'mm');
   bind('m-ars', () => screenArsenal(screenMain));
   const nm = () => { const v = $('in-name').value.trim(); if (v) { PROFILE.name = v; saveProfile(); } return PROFILE.name || 'Komandan'; };
   $('in-name').onchange = nm;
@@ -11170,7 +11192,7 @@ const PROD_B2 = b => !!BLDS[b.type].prod && b.type !== 'gudang';
 function tabForBld(b) { const f = UNITS[BLDS[b.type].prod[0]].from; return b.type === 'komando' ? 'kendaraan' : f.includes('barak') ? 'infanteri' : f.includes('landasan') ? 'udara' : 'kendaraan'; }
 
 // ---------- mode & perintah ----------
-function setMode(m, info) { U.mode = m; const mi = $('modeinfo'); if (m) { mi.textContent = info; mi.classList.remove('hidden'); } else mi.classList.add('hidden'); document.querySelectorAll('#cmds .btn').forEach(b => b.classList.toggle('on', b.dataset.m === m)); }
+function setMode(m, info) { U.mode = m; const mi = $('modeinfo'); if (m) { const tc = U.touch || (window.matchMedia && matchMedia('(pointer:coarse)').matches); mi.textContent = tc ? String(info).replace(/ — klik peta \(klik kanan\/Esc batal\)/, ' — ketuk lokasi di peta').replace(/\s*\(klik kanan\/Esc batal\)/, '') : info; if (tc) { const x = document.createElement('button'); x.id = 'mode-x'; x.textContent = '✕ Batal'; x.onclick = ev => { ev.stopPropagation(); exitMode(); }; mi.appendChild(x); } mi.classList.remove('hidden'); } else mi.classList.add('hidden'); document.querySelectorAll('#cmds .btn').forEach(b => b.classList.toggle('on', b.dataset.m === m)); }
 function exitMode() { setMode(null); U.placeType = null; if (U.ghost) U.ghost.root.visible = false; }
 function enterPlace(type) { U.placeType = type; setMode('place', 'Pasang ' + BLDS[type].name + ' — klik peta (klik kanan/Esc batal)'); }
 function selEnts() { const a = []; for (const id of U.sel) { const e = S.byId.get(id); if (e && !e.dead && e.team === ME) a.push(e); } return a; }
@@ -11360,7 +11382,9 @@ function goFS() {
 function toggleFS() { if (fsOn()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } else goFS().then(ok => { if (!ok) toastUI('Browser ini tidak mendukung layar penuh', 'bad'); }); }
 function checkRot() {
   const r = $('rot'); if (!r) return; const portrait = innerHeight > innerWidth && matchMedia('(pointer:coarse)').matches;
-  r.classList.remove('need');
+  if (!portrait) { U.rotSkip = false; clearTimeout(U.rotT); U.rotT = 0; r.classList.remove('need'); return; }
+  r.classList.toggle('need', !U.rotSkip);
+  if (!U.rotSkip && !U.rotT) U.rotT = setTimeout(() => { U.rotSkip = true; U.rotT = 0; checkRot(); }, 7000);
 }
 addEventListener('resize', checkRot); addEventListener('orientationchange', () => setTimeout(checkRot, 250));
 window.addEventListener('load', () => {
@@ -11494,7 +11518,7 @@ function idleTick() {
 }
 // ----- panel kanan hanya muncul saat dibutuhkan -----
 function sideTick() {
-  const sd = $('side'); if (!sd) return; const show = !!U.sideManual || ctxSig() !== ''; sd.classList.toggle('off', !show);
+  const sd = $('side'); if (!sd) return; const tc = U.touch || (window.matchMedia && matchMedia('(pointer:coarse)').matches), plc = U.mode === 'place' && (tc || innerWidth < 1000), show = !plc && (!!U.sideManual || ctxSig() !== ''); sd.classList.toggle('off', !show);
   const bs = $('b-side'); if (bs) bs.classList.toggle('on', !!U.sideManual);
 }
 function uiTick2() { cursorTick(); idleTick(); sideTick(); }
@@ -11721,6 +11745,10 @@ Object.assign(I18N_EN, {
   'Bangun Pembangkit Listrik lebih dulu — hampir semua bangunan butuh daya.': 'Build a Power Plant first — almost every building needs power.', 'Gudang Pasokan dekat kristal biru membuat truk bolak-balik lebih cepat.': 'A Supply Depot near the blue crystals makes trucks shuttle faster.', 'Tekan Shift saat klik kartu untuk mengantre 5 unit sekaligus.': 'Hold Shift while clicking a card to queue 5 units at once.', 'Jet Tempur menembakkan satu roket besar lalu kembali ke Pangkalan Udara untuk isi ulang.': 'Fighter Jets fire one big rocket, then return to the Air Base to reload.', 'Menara Anti-Udara wajib ada kalau musuh punya helikopter atau drone.': 'Build Anti-Air Towers if the enemy has helicopters or drones.', 'Klik bangunan produksi dulu — baru kartu unitnya muncul di panel kanan.': 'Click a production building first — only then do its unit cards appear on the right.', 'Penyulingan Pasokan memberi uang +6 per detik tanpa truk, asal dayanya cukup.': 'A Supply Refinery gives +6 money per second without trucks, as long as power is enough.', 'Klik kanan musuh untuk menyerang; klik kanan tanah untuk bergerak.': 'Right-click an enemy to attack; right-click the ground to move.', 'Jangan biarkan daya kurang: menara dan produksi berhenti saat listrik habis.': 'Keep power up: towers and production stop when the power runs out.', 'Di Mode Bertahan, jaga mulut lorong — semua musuh darat harus lewat sana.': 'In Survival mode, hold the mouth of the pass — every ground enemy must come through it.',
   'PERTEMPURAN': 'BATTLE', 'MODE BERTAHAN': 'SURVIVAL MODE', 'TIPS': 'TIPS', 'Menyusun peta…': 'Building the map…', 'Menyiapkan markas & pasukan…': 'Preparing base & troops…', 'Membangun dunia 3D…': 'Building the 3D world…', 'Siap bertempur!': 'Ready for battle!', 'Memuat pertandingan…': 'Loading match…', 'Faksi: ': 'Faction: ', 'Lawan: ': 'Opponent: ', 'Peta: ': 'Map: ', 'pemain': 'players', 'Bertahan ': 'Survive ', ' menit': ' min'
 });
+
+Object.assign(I18N_EN, {'Putar ke mode landscape': 'Rotate to landscape', 'Medan perang terasa jauh lebih luas dan kontrol lebih nyaman saat layar dimiringkan.': 'The battlefield feels much wider and controls are more comfortable with the screen turned sideways.', '✕ Batal': '✕ Cancel', ' — ketuk lokasi di peta': ' — tap a spot on the map'});
+
+Object.assign(I18N_EN,{'Layar lebih luas & kontrol lebih nyaman.':'A wider view and more comfortable controls.','⛶ Layar penuh':'⛶ Fullscreen'});
 
 // ---- 76_i18n.js ----
 'use strict';
@@ -12062,8 +12090,41 @@ function setObjective() { const e = $('obj-txt'); if (!e) return; e.textContent 
 'use strict';
 // ===== V.1.16: Multiplayer 2 pemain (WebRTC langsung, tanpa server; kode undangan disalin-tempel) =====
 const MPL = { role: null, peerName: '', peerFac: 'v', myFac: 'v', map: 0, started: false };
-const enc64 = o => 'VF1:' + btoa(unescape(encodeURIComponent(JSON.stringify(o))));
-const dec64 = s => JSON.parse(decodeURIComponent(escape(atob(String(s).trim().replace(/^VF1:/, '')))));
+// Kode undangan/jawaban dipadatkan: hanya data penting SDP (ufrag, pwd, sidik jari, kandidat) dikemas biner -> ±140 karakter
+const _b64u = u8 => btoa(String.fromCharCode.apply(null, u8)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const _unb64u = s => Uint8Array.from(atob(String(s).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+function enc64(o) {
+  const sdp = o.d.sdp, g = re => { const m = re.exec(sdp); return m ? m[1] : ''; }, out = [], str = t => { out.push(t.length); for (let i = 0; i < t.length; i++) out.push(t.charCodeAt(i) & 255); };
+  const vm = /(\d+)\.(\d+)$/.exec(o.v) || [0, 0, 0], fp = g(/a=fingerprint:sha-256 ([0-9A-Fa-f:]+)/).split(':').map(h => parseInt(h, 16));
+  out.push(+vm[1], +vm[2], o.t === 'offer' ? 1 : 0); str(g(/a=ice-ufrag:(\S+)/)); str(g(/a=ice-pwd:(\S+)/)); for (let i = 0; i < 32; i++) out.push(fp[i] || 0);
+  const cs = []; for (const m of sdp.matchAll(/a=candidate:\S+ 1 udp \d+ (\S+) (\d+) typ (host|srflx)/g)) cs.push({ a: m[1], p: +m[2], t: m[3] });
+  cs.sort((x, y) => (y.t === 'srflx') - (x.t === 'srflx')); const pick = [], seen = new Set(); let mdns = 0;
+  for (const c of cs) { if (/^fe80/i.test(c.a) || seen.has(c.a + c.p)) continue; if (/\.local$/.test(c.a)) { if (mdns++) continue; } seen.add(c.a + c.p); pick.push(c); if (pick.length >= 5) break; }
+  out.push(pick.length);
+  for (const c of pick) {
+    const v4 = /^(\d+)\.(\d+)\.(\d+)\.(\d+)$/.exec(c.a), u = /^([0-9a-f]{8})-([0-9a-f]{4})-([0-9a-f]{4})-([0-9a-f]{4})-([0-9a-f]{12})\.local$/i.exec(c.a);
+    if (v4) { out.push(c.t === 'srflx' ? 1 : 0, +v4[1], +v4[2], +v4[3], +v4[4]); }
+    else if (u) { out.push(2); const h = u.slice(1).join(''); for (let i = 0; i < 32; i += 2) out.push(parseInt(h.substr(i, 2), 16)); }
+    else { out.push(c.t === 'srflx' ? 4 : 3); str(c.a); }
+    out.push(c.p >> 8, c.p & 255);
+  }
+  return _b64u(Uint8Array.from(out));
+}
+function dec64(txt) {
+  const b = _unb64u(String(txt).trim().replace(/\s+/g, '').replace(/^VF1:/, '')); let i = 0; const rd = () => b[i++], str = () => { const n = rd(); let t = ''; for (let k = 0; k < n; k++) t += String.fromCharCode(rd()); return t; };
+  const ma = rd(), mi = rd(), isOffer = rd() === 1, uf = str(), pw = str(), fp = []; for (let k = 0; k < 32; k++) fp.push(('0' + rd().toString(16)).slice(-2).toUpperCase());
+  const n = rd(), cl = []; let id = 1;
+  for (let k = 0; k < n; k++) {
+    const kd = rd(); let addr, typ = 'host';
+    if (kd === 0 || kd === 1) { addr = rd() + '.' + rd() + '.' + rd() + '.' + rd(); if (kd === 1) typ = 'srflx'; }
+    else if (kd === 2) { let h = ''; for (let q = 0; q < 16; q++) h += ('0' + rd().toString(16)).slice(-2); addr = [h.substr(0, 8), h.substr(8, 4), h.substr(12, 4), h.substr(16, 4), h.substr(20)].join('-') + '.local'; }
+    else { addr = str(); if (kd === 4) typ = 'srflx'; }
+    const port = (rd() << 8) | rd(), pr = typ === 'host' ? 2122260223 - id : 1686052607 - id;
+    cl.push('a=candidate:' + (id++) + ' 1 udp ' + pr + ' ' + addr + ' ' + port + ' typ ' + typ + (typ === 'srflx' ? ' raddr 0.0.0.0 rport 0' : ''));
+  }
+  const sdp = ['v=0', 'o=- 1 2 IN IP4 127.0.0.1', 's=-', 't=0 0', 'a=group:BUNDLE 0', 'a=msid-semantic: WMS', 'm=application 9 UDP/DTLS/SCTP webrtc-datachannel', 'c=IN IP4 0.0.0.0', 'a=ice-ufrag:' + uf, 'a=ice-pwd:' + pw, 'a=fingerprint:sha-256 ' + fp.join(':'), 'a=setup:' + (isOffer ? 'actpass' : 'active'), 'a=mid:0', 'a=sctp-port:5000', 'a=max-message-size:262144'].concat(cl).join('\r\n') + '\r\n';
+  return { t: isOffer ? 'offer' : 'answer', d: { type: isOffer ? 'offer' : 'answer', sdp }, v: 'V.' + ma + '.' + mi };
+}
 function mkPC() {
   const pc = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] }); NET.pc = pc;
   pc.onconnectionstatechange = () => { if (['failed', 'disconnected', 'closed'].includes(pc.connectionState)) netLost(); };
@@ -12081,7 +12142,7 @@ function mpSupported() { return typeof RTCPeerConnection !== 'undefined'; }
 function screenMP() {
   U.inGame = false; $('hud').classList.add('hidden');
   showScreen('<div class="panel glass"><h2>🌐 Multiplayer (2 pemain)</h2>' +
-    '<div class="small">Satu pemain menjadi <b>Tuan Rumah</b>, satunya <b>Tamu</b>. Tidak perlu server: kalian saling menukar kode lewat chat (WhatsApp, Telegram, dll). Kedua perangkat harus memakai versi game yang sama (' + VERSION + ').</div>' +
+    '<div class="small">Satu pemain menjadi <b>Tuan Rumah</b>, satunya <b>Tamu</b>. Tidak perlu server: kalian saling menukar kode lewat chat (WhatsApp, Telegram, dll). Kodenya pendek (±114 huruf). Kedua perangkat harus memakai versi game yang sama (' + VERSION + ').</div>' +
     '<div class="menu">' + btn('mp-host', '🏠 Jadi Tuan Rumah', 'pri') + btn('mp-join', '🔗 Gabung (punya kode undangan)') + btn('mp-back', '⬅ Kembali') + '</div>' +
     (mpSupported() ? '' : '<div class="small" style="color:var(--bad)">Browser ini tidak mendukung WebRTC.</div>') + '</div>');
   bind('mp-host', screenMPHost); bind('mp-join', screenMPJoin); bind('mp-back', screenMain);
@@ -12156,5 +12217,5 @@ function netWatch() {
   if (!S.over && now - NET.lastRecv > 25000) NET.left = true;
 }
 </script>
-<div id="rot"><div class="ph">📱</div><h2>Putar ke mode landscape</h2><p>Medan perang terasa jauh lebih luas dan kontrol lebih nyaman saat layar dimiringkan.</p><button id="rot-fs">⛶ Layar penuh &amp; mulai</button><button id="rot-skip" class="sk">Lanjut tanpa memutar</button></div>
+<div id="rot"><div class="ph">📱</div><div class="rt"><b>Putar ke mode landscape</b><span>Layar lebih luas &amp; kontrol lebih nyaman.</span></div><button id="rot-fs" title="Layar penuh">⛶ Layar penuh</button><button id="rot-skip" class="sk" title="Tutup">✕</button></div>
 </body></html>

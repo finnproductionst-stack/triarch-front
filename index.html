@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Triarch Front V.1.47</title>
+<title>Triarch Front V.1.48</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2316263a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23070d15%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22a%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffd27a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e8861e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url%28%23g%29%22/%3E%3Crect%20x=%221.5%22%20y=%221.5%22%20width=%2261%22%20height=%2261%22%20rx=%2213%22%20fill=%22none%22%20stroke=%22%232c4a68%22%20stroke-width=%222%22/%3E%3Cpath%20d=%22M32%209%209%2054h12.5L32%2033l10.5%2021H55z%22%20fill=%22none%22%20stroke=%22%239fe4ff%22%20stroke-width=%224.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M32%2026%2022%2047h20z%22%20fill=%22url%28%23a%29%22/%3E%3C/svg%3E"><meta name="theme-color" content="#070d15">
 <style>:root{--bg:#070b10;--ac:#43c6ff;--ac2:#ffb347;--tx:#e8f0f8;--mut:#8ea4ba;--bd:rgba(120,190,255,.22);--ok:#5ee08a;--bad:#ff6b6b;--warn:#ffcf4d;--epic:#c58bff;--gold:#ffd76a;
 --gl:linear-gradient(180deg,rgba(28,42,60,.74),rgba(9,15,23,.78))}
@@ -421,6 +421,20 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 #rot button{padding:6px 10px;font-size:12px;white-space:nowrap}#rot .sk{padding:6px 9px;opacity:.8;border:1px solid var(--bd);background:rgba(255,255,255,.08)}
 @media (pointer:coarse){#selinfo .small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
 @media (pointer:coarse) and (max-height:520px){#selpanel{padding:4px 8px;min-height:0;gap:8px}#selinfo .small{-webkit-line-clamp:1;font-size:10.5px}#selinfo b{font-size:12px}#selinfo .hpbar{margin:2px 0}#cmds{min-width:0;gap:3px}#cmds .btn{padding:3px 5px;font-size:10.5px}}
+
+/* V.1.48: tombol sentuh lebih besar & mudah */
+@media (pointer:coarse){
+  #touchbar .btn{min-height:40px;min-width:92px;font-size:12.5px;padding:8px 10px;border-radius:12px}
+  #cmds .btn{min-height:38px;padding:8px 10px;font-size:12.5px}
+  #side-btns .btn{min-height:36px}
+  #tabs button{min-height:40px}
+  .card{min-height:56px}
+}
+@media (pointer:coarse) and (max-height:520px){
+  #touchbar{gap:4px;max-height:calc(100% - 100px);overflow-y:auto;scrollbar-width:none}
+  #touchbar .btn{min-height:34px;min-width:84px;font-size:11.5px;padding:5px 8px}
+  #cmds .btn{min-height:32px;font-size:11.5px;padding:5px 7px}
+}
 </style></head>
 <body><div id="intro"><video playsinline preload="none"></video><div class="iv-gate"><div class="iv-gl">TRIARCH FRONT</div><button class="iv-go" id="iv-go" disabled>MEMUAT…</button><div class="iv-gs">dengan suara</div></div><button class="iv-skip" id="iv-skip">LEWATI ›</button></div>
 <canvas id="gl"></canvas><canvas id="ov"></canvas>
@@ -444,12 +458,12 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
     <div id="side-btns"><button class="btn sm" id="b-repair">🔧 Perbaiki</button><button class="btn sm" id="b-sell">💲 Jual</button></div>
   </div>
   <div id="selpanel" class="glass hidden"><div id="selinfo"></div><div id="cmds"></div></div>
-  <div id="touchbar" class="hidden"><button class="btn sm" id="t-box">⬚ Kotak</button><button class="btn sm" id="t-desel">✕ Batal pilih</button><button class="btn sm" id="t-alert">🔔 Alarm</button></div>
+  <div id="touchbar" class="hidden"><button class="btn sm" id="t-box">⬚ Kotak</button><button class="btn sm" id="t-desel">✕ Batal pilih</button><button class="btn sm" id="t-alert">🔔 Alarm</button><button class="btn sm" id="t-army">⚔ Semua pasukan</button><button class="btn sm" id="t-same">🔁 Pilih sejenis</button><button class="btn sm" id="t-stop">⏹ Stop</button></div>
   <div id="modeinfo" class="hidden"></div>
 </div>
 <div id="tip" class="glass hidden"></div>
 <div id="screens"></div><div id="veil"></div>
-<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.47 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
+<div id="splash"><div class="sp-in"><div class="logo2"><svg class="emb" viewBox="0 0 64 64"><path d="M32 4 6 52h12l14-26 14 26h12z" fill="none" stroke="#9fe4ff" stroke-width="3"/><path d="M32 22 20 46h24z" fill="#43c6ff" opacity=".85"/></svg><div class="l1">TRIARCH</div><div class="l2">FRONT</div><div class="l3">V.1.48 · STRATEGI WAKTU NYATA</div></div><div class="sp-bar"><div id="splash-txt">Memuat…</div><div class="bar"><i id="splash-bar"></i></div></div><svg class="radar" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#43c6ff" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="16" fill="none" stroke="#43c6ff" stroke-width="1" opacity=".5"/><path d="M32 32 56 20" stroke="#8be3ff" stroke-width="2"/></svg></div></div>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -6318,7 +6332,7 @@ input[type=range]{accent-color:var(--ac);flex:1;min-width:120px}
 'use strict';
 let ME = 0; // indeks tim milik pemain di perangkat ini (multiplayer: 0 = tuan rumah, 1 = tamu)
 // ===== TRIARCH FRONT - konfigurasi & data =====
-const VERSION = 'V.1.47';
+const VERSION = 'V.1.48';
 const TITLE = 'TRIARCH FRONT';
 const TILE = 2, MAPN = 192, WORLD = TILE * MAPN, MAPK = MAPN / 96;
 const SIM_DT = 1 / 30;
@@ -7083,7 +7097,7 @@ function fire(src, t, w) {
   const bonus = (!isB && S.teams[src.team].res && S.teams[src.team].res.amunisi) ? 1.15 : 1, tyT = airH(t) + 1.2;
   src.cd = w.rate * (src.k === 'u' && buffOn(src.team, 'sprint') ? 0.77 : 1);
   if (w.strike && src.k === 'u') { src.rtb = true; src.tgt = 0; }
-  ev({ t: 'snd', n: w.sfx, x: sx, z: sz });
+  ev({ t: 'snd', n: wSfx(w), x: sx, z: sz });
   if (!w.speed) {
     const dmg = w.dmg * MULT[w.kind][t.armor] * VET_DMG[src.vet || 0] * bonus;
     ev({ t: 'shot', kind: w.kind, x: ox, y: oy, z: oz, tx: t.x + (Math.random() - 0.5) * 0.6, ty: tyT, tz: t.z + (Math.random() - 0.5) * 0.6, instant: true });
@@ -7688,6 +7702,16 @@ function survivalTick(dt) {
       issue(1, [u.id], { t: 'amove', x: b.x, z: b.z }); } }
 }
 
+// V.1.48: nama suara tembakan menurut jenis senjata
+function wSfx(w) {
+  if (w.kind === 'flame') return 'flame';
+  if (w.kind === 'flak') return 'flak';
+  if (w.sfx === 'rifle' && w.dmg >= 30) return 'sniper';
+  if (w.sfx === 'mg' && w.dmg >= 8) return 'lmg';
+  if (w.sfx === 'rocket' && w.dmg >= 60) return 'rocketH';
+  return w.sfx;
+}
+
 // ---- 31_survival.js ----
 'use strict';
 // ===== V.1.41: Mode Bertahan — markas lengkap siap tempur, dijaga menara, pasukan, tank, heli/jet =====
@@ -7967,7 +7991,7 @@ const AI_LEVELS = {
   easy: { name: 'Mudah', tick: 2.0, trucks: 5, eco: 5, rb: 70, expand: false, builders: 2, def: 3, defStep: 130, barak: 1, pabrik: 1, ref: 1, techAt: 380, wave0: 9, waveInc: 4, firstAttack: 300, maxQ: 1, reserve: 0, repair: false, retreat: false, smart: false, stream: false, sw: 0, bonus: 1 },
   medium: { name: 'Sedang', tick: 1.4, trucks: 5, eco: 7, rb: 30, expand: true, builders: 3, def: 6, defStep: 90, barak: 2, pabrik: 1, ref: 1, techAt: 300, wave0: 12, waveInc: 5, firstAttack: 230, maxQ: 2, reserve: 0.1, repair: true, retreat: false, smart: true, stream: false, sw: 0, bonus: 1 },
   hard: { name: 'Sulit', tick: 1.0, trucks: 5, eco: 9, rb: 10, expand: true, builders: 4, def: 12, defStep: 60, barak: 2, pabrik: 2, ref: 2, techAt: 240, wave0: 15, waveInc: 6, firstAttack: 170, maxQ: 2, reserve: 0.15, repair: true, retreat: true, smart: true, stream: true, sw: 600, bonus: 1 },
-  brutal: { name: 'Brutal', tick: 0.6, trucks: 6, eco: 14, rb: 3, expand: true, builders: 7, def: 20, defStep: 42, barak: 3, pabrik: 3, ref: 3, techAt: 190, wave0: 14, waveInc: 7, firstAttack: 120, maxQ: 3, reserve: 0.2, repair: true, retreat: true, smart: true, stream: true, sw: 480, bonus: 1.5 }
+  brutal: { name: 'Brutal', tick: 0.4, trucks: 7, eco: 16, rb: 2, expand: true, builders: 9, def: 26, defStep: 32, barak: 4, pabrik: 4, ref: 4, techAt: 140, wave0: 20, waveInc: 10, firstAttack: 85, maxQ: 3, reserve: 0.2, repair: true, retreat: true, smart: true, stream: true, sw: 360, bonus: 2 }
 };
 function aiL(t) { const T = S.teams[t]; return AI_LEVELS[(T && T.lvl) || S.level] || AI_LEVELS.easy; }
 function aiState(T) {
@@ -8259,7 +8283,7 @@ const Snd = {
     if (now - l[0] < 100) l[1]++; else { l[0] = now; l[1] = 0; } this.last[name] = l;
     // V.1.46: tidak ada suara yang dibuang; kalau ramai, suara biasa dikecilkan (min 22%), suara notifikasi/penting tetap penuh
     let vol = (this.keep && this.keep[name]) || l[1] <= 3 ? 1 : Math.max(0.22, 1 / (1 + (l[1] - 3) * 0.12));
-    if (!global && x != null && typeof R !== 'undefined' && R.cam3) { const d = Math.hypot(x - R.cam3.x, z - R.cam3.z); vol = clamp(1.15 - d / 110, 0, 1); if (vol <= 0.02) return; }
+    if (!global && x != null && typeof R !== 'undefined' && R.cam3) { const d = Math.hypot(x - R.cam3.x, z - R.cam3.z); vol = clamp(1.15 - d / (110 * ((this.far && this.far[name]) || 1)), 0, 1); if (vol <= 0.02) return; }
     if (this.ext[name] && !(this.extN > 28 && this.synth[name] && !(this.keep && this.keep[name]))) { try { const a = this.ext[name].cloneNode(); a.volume = clamp(vol * this.vol.sfx * this.vol.master, 0, 1); this.extN = (this.extN || 0) + 1; a.addEventListener('ended', () => { Snd.extN--; }, { once: true }); a.play().catch(() => { Snd.extN--; }); } catch (e) { } return; }
     const f = this.synth[name]; if (f) { try { f.call(this, vol); } catch (e) { } }
   },
@@ -8679,6 +8703,37 @@ const INTRO_VIDEO_B64 = 'AAAAGGZ0eXBtcDQyAAAAAGlzb21tcDQyAADkeXV1aWTY/sPWGw5IPJK
     return _uc.apply(this, arguments);
   };
   const tb = document.getElementById('tabs'); if (tb) { const s = document.createElement('div'); s.id = 'tabttl'; s.textContent = '🏗️ Bangunan'; tb.appendChild(s); }
+})();
+
+// ---- 59_sfx4.js ----
+'use strict';
+// ===== V.1.48: suara tembakan per jenis senjata + ledakan jauh lebih besar =====
+(function () {
+  const S4 = Snd.synth, N = (...a) => Snd.noise(...a), T = (...a) => Snd.tone(...a), rv = (a, b) => a + Math.random() * (b - a);
+  Snd.far = { boom1: 1.6, boom2: 2.2, boom3: 3, howitzer: 2, cannon2: 1.5, cannon: 1.3, rocket: 1.3, superweapon: 3 };
+  Object.assign(S4, {
+    // senapan infanteri: retakan tajam + gema pendek
+    rifle(v) { const p = rv(0.85, 1.2); N(0.025, 'highpass', 4200 * p, 3000, 0.7 * v); N(0.16, 'bandpass', 2400 * p, 450, 0.6 * v); T('square', 210 * p, 60, 0.08, 0.2 * v); N(0.5, 'lowpass', 800, 120, 0.2 * v, 0.03); },
+    // penembak jitu: dentuman berat dan retak panjang
+    sniper(v) { const p = rv(0.92, 1.05); N(0.03, 'highpass', 3800, 2400, 0.8 * v); N(0.3, 'bandpass', 1500 * p, 260, 0.75 * v); T('sine', 120 * p, 45, 0.25, 0.55 * v); N(0.9, 'lowpass', 600, 100, 0.25 * v, 0.05); },
+    // senapan mesin ringan: letupan padat
+    mg(v) { const p = rv(0.9, 1.15); N(0.02, 'highpass', 3600 * p, 2800, 0.55 * v); N(0.09, 'bandpass', 1900 * p, 650, 0.5 * v); T('square', 170 * p, 70, 0.05, 0.14 * v); },
+    lmg(v) { const p = rv(0.85, 1.05); N(0.025, 'highpass', 3000 * p, 2200, 0.6 * v); N(0.12, 'bandpass', 1500 * p, 420, 0.6 * v); T('sawtooth', 140 * p, 55, 0.07, 0.2 * v); },
+    // meriam penangkis udara: ketukan cepat bernada tinggi
+    flak(v) { const p = rv(0.95, 1.2); N(0.03, 'highpass', 3000, 2000, 0.5 * v); N(0.14, 'bandpass', 1200 * p, 400, 0.55 * v); T('square', 320 * p, 120, 0.06, 0.18 * v); T('triangle', 1100, 500, 0.05, 0.1 * v); },
+    flame(v) { N(0.35, 'bandpass', 700, 300, 0.55 * v); N(0.3, 'lowpass', 500, 120, 0.4 * v); },
+    // tank: dentuman keras, gema, ruang bergetar
+    cannon(v) { const p = rv(0.9, 1.1); N(0.04, 'highpass', 2800, 1800, 0.8 * v); N(0.6, 'lowpass', 2000 * p, 80, 1.0 * v); T('sine', 140 * p, 32, 0.55, 1.0 * v); T('triangle', 800, 250, 0.12, 0.12 * v, 0.02); N(1.3, 'lowpass', 450, 70, 0.3 * v, 0.1); },
+    cannon2(v) { const p = rv(0.88, 1.05); N(0.05, 'highpass', 2400, 1500, 0.9 * v); N(0.9, 'lowpass', 1700 * p, 60, 1.2 * v); T('sine', 105 * p, 26, 0.8, 1.2 * v); T('sine', 55, 22, 1.0, 0.7 * v, 0.03); N(1.6, 'lowpass', 400, 55, 0.4 * v, 0.12); },
+    howitzer(v) { N(0.05, 'highpass', 2200, 1400, 0.9 * v); N(1.2, 'lowpass', 1500, 50, 1.3 * v); T('sine', 80, 20, 1.2, 1.3 * v); N(2.0, 'lowpass', 350, 40, 0.4 * v, 0.2); },
+    rocket(v) { N(1.0, 'bandpass', 500, 2800, 0.6 * v, 0, 1.2); N(0.6, 'lowpass', 1400, 150, 0.6 * v); T('sawtooth', rv(110, 160), 380, 0.8, 0.16 * v); N(0.025, 'highpass', 2500, 2000, 0.6 * v); },
+    rocketH(v) { N(1.3, 'bandpass', 400, 2400, 0.7 * v, 0, 1.0); N(0.9, 'lowpass', 1200, 90, 0.8 * v); T('sawtooth', 90, 300, 1.1, 0.2 * v); T('sine', 70, 25, 0.8, 0.6 * v); },
+    // ledakan: retak tajam, bola api, dentum bawah, puing berjatuhan
+    boom1(v) { const p = rv(0.85, 1.15); N(0.04, 'highpass', 3200, 2000, 0.8 * v); N(0.8, 'lowpass', 2400 * p, 110, 1.0 * v); T('sine', 120 * p, 36, 0.6, 0.9 * v); N(1.2, 'lowpass', 500, 60, 0.3 * v, 0.1); for (let i = 0; i < 4; i++) N(0.1, 'bandpass', rv(1500, 3500), 700, 0.18 * v, 0.2 + i * rv(0.06, 0.15)); },
+    boom2(v) { const p = rv(0.85, 1.1); N(0.05, 'highpass', 3000, 1800, 0.95 * v); N(1.5, 'lowpass', 2000 * p, 70, 1.3 * v); T('sine', 95 * p, 26, 1.2, 1.3 * v); T('sine', 50, 20, 1.4, 0.7 * v, 0.04); N(2.2, 'lowpass', 450, 45, 0.45 * v, 0.12); for (let i = 0; i < 7; i++) N(0.12, 'bandpass', rv(1000, 3200), 500, 0.22 * v, 0.25 + i * rv(0.07, 0.2)); },
+    boom3(v) { const p = rv(0.88, 1.05); N(0.06, 'highpass', 2600, 1500, 1.0 * v); N(2.6, 'lowpass', 1800 * p, 45, 1.6 * v); T('sine', 70 * p, 18, 2.2, 1.6 * v); T('sine', 42, 16, 2.8, 1.0 * v, 0.06); N(3.4, 'lowpass', 380, 35, 0.6 * v, 0.2); for (let i = 0; i < 12; i++) N(0.14, 'bandpass', rv(800, 3000), 450, 0.24 * v, 0.35 + i * rv(0.08, 0.24)); },
+    death(v) { const p = rv(0.8, 1.3); T('sawtooth', 340 * p, 90 * p, 0.34, 0.16 * v, 0, 7); N(0.2, 'bandpass', 1400 * p, 500, 0.22 * v); T('triangle', 220 * p, 70, 0.4, 0.09 * v, 0.05); }
+  });
 })();
 
 // ---- 60_render.js ----
@@ -11755,6 +11810,7 @@ Object.assign(I18N_EN, {
 Object.assign(I18N_EN, {'Putar ke mode landscape': 'Rotate to landscape', 'Medan perang terasa jauh lebih luas dan kontrol lebih nyaman saat layar dimiringkan.': 'The battlefield feels much wider and controls are more comfortable with the screen turned sideways.', '✕ Batal': '✕ Cancel', ' — ketuk lokasi di peta': ' — tap a spot on the map'});
 
 Object.assign(I18N_EN,{'Layar lebih luas & kontrol lebih nyaman.':'A wider view and more comfortable controls.','⛶ Layar penuh':'⛶ Fullscreen'});
+Object.assign(I18N_EN, { '⚔ Semua pasukan': '⚔ All troops', '🔁 Pilih sejenis': '🔁 Select same type', '⏹ Stop': '⏹ Stop', 'Belum ada pasukan': 'No troops yet', 'Pilih satu unit dulu': 'Select a unit first' });
 
 // ---- 76_i18n.js ----
 'use strict';
@@ -12045,6 +12101,10 @@ function initHUDButtons() {
   $('b-repair').onclick = () => { const b = selEnts().filter(e => e.k === 'b'); if (b.length) uIssue(b.map(e => e.id), { t: 'trepair' }); else if (U.mode === 'repair') exitMode(); else setMode('repair', 'Klik bangunan untuk memperbaiki'); };
   $('b-gen').onclick = screenGenerals;
   $('t-box').onclick = () => { U.touchBox = !U.touchBox; $('t-box').classList.toggle('on', U.touchBox); };
+  const tb = (id, fn) => { const e = $(id); if (e) e.onclick = () => { Snd.init(); Snd.play('click', null, null, true); fn(); }; };
+  tb('t-army', () => { const l = S.ents.filter(e => !e.dead && e.k === 'u' && e.team === ME && UNITS[e.type].w && !UNITS[e.type].builder); U.sel.clear(); l.forEach(e => U.sel.add(e.id)); toastUI(l.length ? l.length + ' pasukan dipilih — ketuk peta untuk menyerang/bergerak' : 'Belum ada pasukan', l.length ? 'ok' : 'bad'); });
+  tb('t-same', () => { const ts = new Set(selEnts().filter(e => e.k === 'u').map(e => e.type)); if (!ts.size) { toastUI('Pilih satu unit dulu', 'bad'); return; } const l = S.ents.filter(e => !e.dead && e.k === 'u' && e.team === ME && ts.has(e.type)); l.forEach(e => U.sel.add(e.id)); toastUI(l.length + ' unit sejenis dipilih', 'ok'); });
+  tb('t-stop', () => sendCmd({ t: 'stop' }));
   $('t-desel').onclick = () => { U.sel.clear(); exitMode(); }; $('t-alert').onclick = jumpAlert;
 }
 
